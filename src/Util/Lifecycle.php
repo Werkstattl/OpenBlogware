@@ -140,6 +140,10 @@ class Lifecycle
                                             'source' => 'static',
                                             'value' => true,
                                         ],
+                                        'showTags' => [
+                                            'source' => 'static',
+                                            'value' => true,
+                                        ],
                                         'fullWidth' => [
                                             'source' => 'static',
                                             'value' => false,

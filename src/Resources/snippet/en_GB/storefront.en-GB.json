@@ -4,7 +4,8 @@
             "meta": {
                 "publishDate": "Publish date",
                 "author": "Author",
-                "category": "Categories"
+                "categories": "Categories",
+                "tags": "Tags"
             }
         },
         "element": {

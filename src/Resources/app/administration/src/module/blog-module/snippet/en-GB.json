@@ -148,6 +148,7 @@
                         "label": "Detail view meta information",
                         "showAuthor": "Show author",
                         "showCategories": "Show categories",
+                        "showTags": "Show tags",
                         "fullWidth": "Full width"
                     }
                 },
