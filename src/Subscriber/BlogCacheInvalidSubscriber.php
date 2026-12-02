@@ -147,6 +147,10 @@ class BlogCacheInvalidSubscriber implements EventSubscriberInterface
         /** @var list<string> $ids */
         $ids = $this->blogRepository->searchIds(new Criteria(), $context)->getIds();
 
+        if ($ids === []) {
+            return;
+        }
+
         $this->seoUrlUpdater->update(BlogSeoUrlRoute::ROUTE_NAME, $ids);
     }
 
