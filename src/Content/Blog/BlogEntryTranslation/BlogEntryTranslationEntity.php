@@ -21,8 +21,6 @@ class BlogEntryTranslationEntity extends TranslationEntity
 
     protected ?string $slug = null;
 
-    protected ?string $content = null;
-
     protected ?string $teaser = null;
 
     protected ?string $metaTitle = null;
@@ -77,16 +75,6 @@ class BlogEntryTranslationEntity extends TranslationEntity
     public function setSlug(?string $slug): void
     {
         $this->slug = $slug;
-    }
-
-    public function getContent(): ?string
-    {
-        return $this->content;
-    }
-
-    public function setContent(?string $content): void
-    {
-        $this->content = $content;
     }
 
     public function getTeaser(): ?string

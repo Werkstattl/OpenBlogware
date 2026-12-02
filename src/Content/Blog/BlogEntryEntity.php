@@ -28,8 +28,6 @@ class BlogEntryEntity extends Entity
 
     protected ?string $metaDescription = null;
 
-    protected ?string $content = null;
-
     protected bool $active;
 
     protected bool $detailTeaserImage;
@@ -104,16 +102,6 @@ class BlogEntryEntity extends Entity
     public function setMetaDescription(?string $metaDescription): void
     {
         $this->metaDescription = $metaDescription;
-    }
-
-    public function getContent(): ?string
-    {
-        return $this->content;
-    }
-
-    public function setContent(?string $content): void
-    {
-        $this->content = $content;
     }
 
     public function getAuthorId(): string
