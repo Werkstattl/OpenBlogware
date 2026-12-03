@@ -9,22 +9,22 @@
         class="werkl-cms-el-config-blog-detail-meta"
     >
         {% block werkl_cms_element_blog_detail_config_meta_show_author %}
-        <mt-checkbox
-            v-model:checked="element.config.showAuthor.value"
+        <mt-switch
+            v-model="element.config.showAuthor.value"
             :label="$tc('werkl-blog.elements.blogDetail.config.showMeta.showAuthor')"
         />
         {% endblock %}
 
         {% block werkl_cms_element_blog_detail_config_meta_show_category %}
-        <mt-checkbox
-            v-model:checked="element.config.showCategory.value"
+        <mt-switch
+            v-model="element.config.showCategory.value"
             :label="$tc('werkl-blog.elements.blogDetail.config.showMeta.showCategory')"
         />
         {% endblock %}
 
         {% block werkl_cms_element_blog_detail_config_meta_full_width %}
-        <mt-checkbox
-            v-model:checked="element.config.fullWidth.value"
+        <mt-switch
+            v-model="element.config.fullWidth.value"
             :label="$tc('werkl-blog.elements.blogDetail.config.showMeta.fullWidth')"
         />
         {% endblock %}

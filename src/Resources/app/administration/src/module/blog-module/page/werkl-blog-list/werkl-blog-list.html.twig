@@ -120,7 +120,7 @@
             <template #column-active="{ item, isInlineEdit }">
                 {% block werkl_blog_list_grid_columns_name_inline_edit %}
                 <template v-if="isInlineEdit">
-                    <mt-checkbox v-model:checked="item.active"/>
+                    <mt-switch v-model="item.active"/>
                 </template>
                 {% endblock %}
 
