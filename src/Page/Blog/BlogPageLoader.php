@@ -155,7 +155,7 @@ class BlogPageLoader
         $metaInformation->setMetaDescription($metaDescription ?? '');
         $metaInformation->setCanonical($canonical);
 
-        if ($blogEntry->getPublishedAt() > new \DateTime()) {
+        if ($blogEntry->getNoindex() || $blogEntry->getPublishedAt() > new \DateTime()) {
             $metaInformation->setRobots('noindex');
         }
     }

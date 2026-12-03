@@ -34,6 +34,14 @@
                 "canonical": {
                     "label": "Canonical URL",
                     "placeholder": "Enter canonical URL..."
+                },
+                "noindex": {
+                    "label": "Prevent indexing",
+                    "notice": {
+                        "title": "Attention!",
+                        "text": "This blog entry will not be indexed by search engines.",
+                        "help": "To allow indexing, disable the setting <em>{configLabel}</em>."
+                    }
                 }
             },
             "sidebar": {

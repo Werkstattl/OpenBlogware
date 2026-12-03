@@ -34,6 +34,8 @@ class BlogEntryEntity extends Entity
 
     protected bool $detailTeaserImage;
 
+    protected bool $noindex;
+
     protected ?BlogEntryTranslationCollection $translations = null;
 
     protected ?BlogCategoryCollection $blogCategories = null;
@@ -154,6 +156,16 @@ class BlogEntryEntity extends Entity
     public function setDetailTeaserImage(bool $detailTeaserImage): void
     {
         $this->detailTeaserImage = $detailTeaserImage;
+    }
+
+    public function getNoindex(): bool
+    {
+        return $this->noindex;
+    }
+
+    public function setNoindex(bool $noindex): void
+    {
+        $this->noindex = $noindex;
     }
 
     public function getTranslations(): ?BlogEntryTranslationCollection

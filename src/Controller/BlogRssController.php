@@ -6,6 +6,7 @@ namespace Werkl\OpenBlogware\Controller;
 use Shopware\Core\Framework\Adapter\Cache\Event\AddCacheTagEvent;
 use Shopware\Core\Framework\DataAbstractionLayer\EntityRepository;
 use Shopware\Core\Framework\DataAbstractionLayer\Search\Criteria;
+use Shopware\Core\Framework\DataAbstractionLayer\Search\Filter\EqualsFilter;
 use Shopware\Core\System\SalesChannel\SalesChannelContext;
 use Shopware\Storefront\Controller\StorefrontController;
 use Shopware\Storefront\Page\GenericPageLoaderInterface;
@@ -45,11 +46,10 @@ class BlogRssController extends StorefrontController
             self::ALL_TAG
         ));
 
-        $dateTime = new \DateTime();
-
         $criteria = new Criteria();
         $criteria->addAssociations(['blogAuthor.salutation', 'tags']);
         $criteria->addFilter(new BlogEntryActiveFilter($context->getSalesChannelId()));
+        $criteria->addFilter(new EqualsFilter('noindex', false));
 
         $results = $this->blogRepository->search($criteria, $context->getContext())->getEntities();
 

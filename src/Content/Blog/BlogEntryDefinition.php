@@ -60,6 +60,7 @@ class BlogEntryDefinition extends EntityDefinition
             (new IdField('id', 'id'))->addFlags(new Required(), new PrimaryKey(), new ApiAware()),
             (new BoolField('active', 'active'))->addFlags(new ApiAware()),
             (new BoolField('detail_teaser_image', 'detailTeaserImage'))->addFlags(new ApiAware()),
+            (new BoolField('noindex', 'noindex'))->addFlags(new ApiAware()),
 
             (new FkField('author_id', 'authorId', BlogAuthorDefinition::class))->addFlags(new Required()),
             (new FkField('cms_page_id', 'cmsPageId', CmsPageDefinition::class))->addFlags(new ApiAware(), new Inherited()),
