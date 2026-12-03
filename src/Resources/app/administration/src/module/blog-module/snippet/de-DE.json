@@ -23,8 +23,14 @@
         "detail": {
             "serp": {
                 "title": "SERP Vorschau",
-                "metaDescription": "Meta Beschreibung",
-                "metaTitle": "Meta Titel"
+                "metaTitle": {
+                    "label": "Meta Titel",
+                    "placeholder": "Meta Titel eingeben ..."
+                },
+                "metaDescription": {
+                    "label": "Meta Beschreibung",
+                    "placeholder": "Meta Beschreibung eingeben ..."
+                }
             },
             "sidebar": {
                 "heading": "Blog detail",
@@ -76,15 +82,15 @@
             },
             "author": {
                 "label": "Autor",
-                "placeholder": "Wähle einen Autor"
+                "placeholder": "Wähle den Autor aus ..."
             },
             "category": {
                 "label": "Kategorien",
-                "placeholder": "Wähle eine Kategorie"
+                "placeholder": "Wähle Kategorien aus ..."
             },
             "salesChannels": {
-                "labelSalesChannels": "Verkaufskanal",
-                "placeholderSalesChannels": "Wähle Verkaufskanäle aus ..."
+                "label": "Verkaufskanal",
+                "placeholder": "Wähle Verkaufskanäle aus ..."
             },
             "warning": {
                 "maxTextCountReached": "Es sind noch {charLeft} Zeichen übrig"
