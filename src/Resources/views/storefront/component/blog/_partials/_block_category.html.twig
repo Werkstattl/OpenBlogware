@@ -4,7 +4,8 @@
         {% set categoriesName = categoriesName|merge([category.translated.name]) %}
     {% endfor %}
     <figure class="werkl-category figure me-2">
-        <figcaption class="figure-caption">{% sw_icon 'folder-thumbnail' style { size: 'sm' } %}
+        <figcaption class="figure-caption">
+            {% sw_icon 'map-closed' style { size: 'sm' } %}
             <span title="{{ 'werkl-blog.detail.meta.category'|trans|striptags }}"
                   data-bs-toggle="tooltip">
                 {{ categoriesName|join(', ') }}

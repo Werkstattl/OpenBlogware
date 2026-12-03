@@ -1,6 +1,7 @@
 {% block werkl_block_partials_author %}
     <figure class="werkl-author figure me-2">
-        <figcaption class="figure-caption">{% sw_icon 'avatar' style { size: 'sm' } %}
+        <figcaption class="figure-caption">
+            {% sw_icon 'avatar' style { size: 'sm' } %}
             <span title="{{ 'werkl-blog.detail.meta.author'|trans|striptags }}"
                   data-bs-toggle="tooltip">
                 {{ author.displayName ?: author.firstName ~ ' ' ~ author.lastName }}
