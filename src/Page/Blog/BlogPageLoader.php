@@ -133,7 +133,7 @@ class BlogPageLoader
         $metaInformation = $page->getMetaInformation();
         $blogEntry = $page->getBlogEntry();
 
-        if ($metaInformation === null) {
+        if ($metaInformation === null || $blogEntry === null) {
             return;
         }
 
