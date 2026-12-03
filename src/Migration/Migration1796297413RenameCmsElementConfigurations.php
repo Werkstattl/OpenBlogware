@@ -28,13 +28,15 @@ class Migration1796297413RenameCmsElementConfigurations extends MigrationStep
         $slotIds = [];
 
         foreach ($renameMapping as $elementType => $configMapping) {
-            $slotIds[$elementType] = $connection->fetchFirstColumn('
+            /** @var list<string> $elementSlotIds */
+            $elementSlotIds = $connection->fetchFirstColumn('
                 SELECT id
                 FROM cms_slot
                 WHERE type = :elementType
             ', [
                 'elementType' => $elementType,
             ]);
+            $slotIds[$elementType] = $elementSlotIds;
 
             foreach ($configMapping as $oldKey => $newKey) {
                 $connection->executeStatement('
