@@ -80,14 +80,6 @@ class Lifecycle
                                             'source' => 'static',
                                             'value' => 'all',
                                         ],
-                                        'showCategoryFilter' => [
-                                            'source' => 'static',
-                                            'value' => true,
-                                        ],
-                                        'showAuthorFilter' => [
-                                            'source' => 'static',
-                                            'value' => true,
-                                        ],
                                         'blogCategories' => [
                                             'source' => 'static',
                                             'value' => [],
@@ -99,6 +91,14 @@ class Lifecycle
                                         'blogTags' => [
                                             'source' => 'static',
                                             'value' => [],
+                                        ],
+                                        'showAuthorFilter' => [
+                                            'source' => 'static',
+                                            'value' => true,
+                                        ],
+                                        'showCategoryFilter' => [
+                                            'source' => 'static',
+                                            'value' => true,
                                         ],
                                     ],
                                 ],
