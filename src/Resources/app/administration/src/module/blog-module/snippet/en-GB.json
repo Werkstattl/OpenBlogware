@@ -23,8 +23,14 @@
         "detail": {
             "serp": {
                 "title": "SERP preview",
-                "metaDescription": "Meta Description",
-                "metaTitle": "Meta Title"
+                "metaTitle": {
+                    "label": "Meta title",
+                    "placeholder": "Enter meta title..."
+                },
+                "metaDescription": {
+                    "label": "Meta description",
+                    "placeholder": "Enter meta description..."
+                }
             },
             "sidebar": {
                 "heading": "Blog detail",
@@ -43,7 +49,7 @@
             "titlePlaceholder": "Enter your blog title",
             "teaserLabel": "Teaser",
             "teaserImageLabel": "Teaser Image",
-            "teaserPlaceholder": "The teaser text which will be shown as an introduction within the blog listing ...",
+            "teaserPlaceholder": "The teaser text which will be shown as an introduction within the blog listing...",
             "tagsLabel": "Tags",
             "tagsPlaceholder": "Enter a tag ...",
             "editorCardTitle": "Your article",
@@ -76,15 +82,15 @@
             },
             "author": {
                 "label": "Author",
-                "placeholder": "Select a blog's author"
+                "placeholder": "Select the author..."
             },
             "category": {
                 "label": "Categories",
-                "placeholder": "Select blog's categories"
+                "placeholder": "Select categories..."
             },
             "salesChannels": {
-                "labelSalesChannels": "Sales Channel",
-                "placeholderSalesChannels": "Add Sales Channels..."
+                "label": "Sales channel",
+                "placeholder": "Select sales channels..."
             },
             "warning": {
                 "maxTextCountReached": "There're {charLeft} character(s) left"
