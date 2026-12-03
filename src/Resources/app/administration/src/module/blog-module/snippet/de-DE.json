@@ -34,6 +34,14 @@
                 "canonical": {
                     "label": "Canonical URL",
                     "placeholder": "Canonical URL eingeben ..."
+                },
+                "noindex": {
+                    "label": "Indizierung verhindern",
+                    "notice": {
+                        "title": "Achtung!",
+                        "text": "Dieser Blog Eintrag wird nicht von Suchmaschinen indexiert.",
+                        "help": "Um die Indizierung zu erlauben, deaktiviere die Einstellung <em>{configLabel}</em>."
+                    }
                 }
             },
             "sidebar": {
