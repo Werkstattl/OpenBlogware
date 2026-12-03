@@ -2,7 +2,7 @@
     <figure class="werkl-category figure me-2">
         <figcaption class="figure-caption">
             {% sw_icon 'map-closed' style { size: 'sm' } %}
-            <span title="{{ 'werkl-blog.detail.meta.category'|trans|striptags }}"
+            <span title="{{ 'werkl-blog.detail.meta.categories'|trans|striptags }}"
                   data-bs-toggle="tooltip">
                 {{ categories|map(category => category.translated.name)|join(', ') }}
             </span>

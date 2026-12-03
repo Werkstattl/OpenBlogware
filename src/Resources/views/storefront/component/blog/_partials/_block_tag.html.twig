@@ -1,0 +1,11 @@
+{% block werkl_block_partials_tag %}
+    <figure class="werkl-tag figure me-2">
+        <figcaption class="figure-caption">
+            {% sw_icon 'tags' style { size: 'sm' } %}
+            <span data-bs-toggle="tooltip"
+                  title="{{ 'werkl-blog.detail.meta.tags'|trans|striptags }}">
+                {{ tags|map(tag => tag.name)|join(', ') }}
+            </span>
+        </figcaption>
+    </figure>
+{% endblock %}

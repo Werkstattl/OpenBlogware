@@ -40,6 +40,7 @@
                     {% block werkl_blog_detail_article_meta %}
                         {% set showAuthor = element.fieldConfig.elements.showAuthor.value ?? element.config.showAuthor.value %}
                         {% set showCategories = element.fieldConfig.elements.showCategories.value ?? element.config.showCategories.value %}
+                        {% set showTags = element.fieldConfig.elements.showTags.value ?? element.config.showTags.value %}
 
                         <div class="werkl-blog-detail-article-meta">
                             {% block werkl_blog_detail_article_meta_publish_date %}
@@ -57,9 +58,17 @@
                             {% endblock %}
 
                             {% block werkl_blog_detail_article_meta_categories %}
-                                {% if showCategories and element.data.blogCategories %}
+                                {% if showCategories and element.data.blogCategories and element.data.blogCategories|length > 0 %}
                                     {% sw_include '@Storefront/storefront/component/blog/_partials/_block_category.html.twig' with {
                                         categories: element.data.blogCategories
+                                    } %}
+                                {% endif %}
+                            {% endblock %}
+
+                            {% block werkl_blog_detail_article_meta_tags %}
+                                {% if showTags and element.data.tags and element.data.tags|length > 0 %}
+                                    {% sw_include '@Storefront/storefront/component/blog/_partials/_block_tag.html.twig' with {
+                                        tags: element.data.tags
                                     } %}
                                 {% endif %}
                             {% endblock %}

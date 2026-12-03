@@ -148,6 +148,7 @@
                         "label": "Detail Ansicht Meta Informationen",
                         "showAuthor": "Zeige Autor",
                         "showCategories": "Zeige Kategorien",
+                        "showTags": "Zeige Tags",
                         "fullWidth": "Volle Breite"
                     }
                 },

@@ -157,6 +157,7 @@ class LifecycleTest extends TestCase
                 [
                     'showAuthor',
                     'showCategories',
+                    'showTags',
                     'fullWidth',
                 ],
             ],
