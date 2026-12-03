@@ -1,6 +1,7 @@
 {% block werkl_block_partials_category %}
     <figure class="werkl-category figure me-2">
-        <figcaption class="figure-caption">{% sw_icon 'folder-thumbnail' style { size: 'sm' } %}
+        <figcaption class="figure-caption">
+            {% sw_icon 'map-closed' style { size: 'sm' } %}
             <span title="{{ 'werkl-blog.detail.meta.category'|trans|striptags }}"
                   data-bs-toggle="tooltip">
                 {{ categories|map(category => category.translated.name)|join(', ') }}
