@@ -1,0 +1,11 @@
+{% block werkl_block_partials_publish_date %}
+    <figure class="werkl-publish-date figure me-2">
+        <figcaption class="figure-caption">
+            {% sw_icon 'calendar' style { size: 'sm' } %}
+            <span data-bs-toggle="tooltip"
+                  title="{{ 'werkl-blog.detail.meta.publishDate'|trans|striptags }}">
+                {{ publishedAt|format_datetime('long', 'none', locale=app.request.locale) }}
+            </span>
+        </figcaption>
+    </figure>
+{% endblock %}

@@ -2,6 +2,7 @@
     "werkl-blog": {
         "detail": {
             "meta": {
+                "publishDate": "Publish date",
                 "author": "Author",
                 "category": "Categories"
             }
