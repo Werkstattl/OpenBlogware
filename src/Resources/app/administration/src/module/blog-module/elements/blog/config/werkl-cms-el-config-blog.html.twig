@@ -59,15 +59,15 @@
         class="werkl-cms-el-config-blog-filter"
     >
         {% block block_werkl_cms_element_blog_config_filter_show_category %}
-        <mt-checkbox
-            v-model:checked="element.config.showCategoryFilter.value"
+        <mt-switch
+            v-model="element.config.showCategoryFilter.value"
             :label="$tc('werkl-blog.elements.blog.config.showFilter.options.filter.category')"
         />
         {% endblock %}
 
         {% block block_werkl_cms_element_blog_config_filter_show_author %}
-        <mt-checkbox
-            v-model:checked="element.config.showAuthorFilter.value"
+        <mt-switch
+            v-model="element.config.showAuthorFilter.value"
             :label="$tc('werkl-blog.elements.blog.config.showFilter.options.filter.author')"
         />
         {% endblock %}
