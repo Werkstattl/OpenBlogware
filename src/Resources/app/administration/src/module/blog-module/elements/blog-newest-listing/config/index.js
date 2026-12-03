@@ -21,20 +21,20 @@ export default {
             return this.repositoryFactory.create('werkl_blog_category');
         },
 
-        showTypeOptions() {
+        showCategoriesOptions() {
             return [
                 {
                     id: 1,
                     value: 'all',
                     label: this.$tc(
-                        'werkl-blog.elements.blogNewestListing.config.showType.options.all'
+                        'werkl-blog.elements.blogNewestListing.config.showCategories.options.all'
                     ),
                 },
                 {
                     id: 2,
                     value: 'select',
                     label: this.$tc(
-                        'werkl-blog.elements.blogNewestListing.config.showType.options.select'
+                        'werkl-blog.elements.blogNewestListing.config.showCategories.options.select'
                     ),
                 },
             ];

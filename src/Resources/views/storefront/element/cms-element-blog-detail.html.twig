@@ -39,7 +39,7 @@
 
                     {% block werkl_blog_detail_article_meta %}
                         {% set showAuthor = element.fieldConfig.elements.showAuthor.value ?? element.config.showAuthor.value %}
-                        {% set showCategory = element.fieldConfig.elements.showCategory.value ?? element.config.showCategory.value %}
+                        {% set showCategories = element.fieldConfig.elements.showCategories.value ?? element.config.showCategories.value %}
 
                         <div class="werkl-blog-detail-article-meta">
                             {% block werkl_blog_detail_article_meta_publish_date %}
@@ -57,7 +57,7 @@
                             {% endblock %}
 
                             {% block werkl_blog_detail_article_meta_categories %}
-                                {% if showCategory and element.data.blogCategories %}
+                                {% if showCategories and element.data.blogCategories %}
                                     {% sw_include '@Storefront/storefront/component/blog/_partials/_block_category.html.twig' with {
                                         categories: element.data.blogCategories
                                     } %}

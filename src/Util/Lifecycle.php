@@ -76,7 +76,7 @@ class Lifecycle
                                             'source' => 'static',
                                             'value' => 5,
                                         ],
-                                        'showType' => [
+                                        'showCategories' => [
                                             'source' => 'static',
                                             'value' => 'all',
                                         ],
@@ -136,7 +136,7 @@ class Lifecycle
                                             'source' => 'static',
                                             'value' => true,
                                         ],
-                                        'showCategory' => [
+                                        'showCategories' => [
                                             'source' => 'static',
                                             'value' => true,
                                         ],

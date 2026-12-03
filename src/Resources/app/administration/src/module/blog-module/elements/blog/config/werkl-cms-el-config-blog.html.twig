@@ -12,17 +12,17 @@
     />
     {% endblock %}
 
-    {% block werkl_cms_element_blog_config_show_type %}
+    {% block werkl_cms_element_blog_config_show_categories %}
     <mt-select
-        v-model="element.config.showType.value"
-        :options="showTypeOptions"
-        :label="$tc('werkl-blog.elements.blog.config.showType.label')"
+        v-model="element.config.showCategories.value"
+        :options="showCategoriesOptions"
+        :label="$tc('werkl-blog.elements.blog.config.showCategories.label')"
     />
     {% endblock %}
 
     {% block werkl_cms_element_blog_config_blog_categories %}
     <werkl-blog-category-tree-field
-        v-if="element.config.showType.value === 'select'"
+        v-if="element.config.showCategories.value === 'select'"
         :categories-collection="blogCategoryCollection"
         :label="$tc('werkl-blog.elements.blog.config.blogCategories.label')"
         :placeholder="$tc('werkl-blog.elements.blog.config.blogCategories.placeholder')"
@@ -58,17 +58,17 @@
         :large="false"
         class="werkl-cms-el-config-blog-filter"
     >
-        {% block block_werkl_cms_element_blog_config_filter_show_category %}
-        <mt-switch
-            v-model="element.config.showCategoryFilter.value"
-            :label="$tc('werkl-blog.elements.blog.config.showFilter.options.filter.category')"
-        />
-        {% endblock %}
-
         {% block block_werkl_cms_element_blog_config_filter_show_author %}
         <mt-switch
             v-model="element.config.showAuthorFilter.value"
             :label="$tc('werkl-blog.elements.blog.config.showFilter.options.filter.author')"
+        />
+        {% endblock %}
+
+        {% block block_werkl_cms_element_blog_config_filter_show_category %}
+        <mt-switch
+            v-model="element.config.showCategoryFilter.value"
+            :label="$tc('werkl-blog.elements.blog.config.showFilter.options.filter.category')"
         />
         {% endblock %}
     </sw-card>

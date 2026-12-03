@@ -141,7 +141,7 @@ class LifecycleTest extends TestCase
                 'listing',
                 [
                     'paginationCount',
-                    'showType',
+                    'showCategories',
                     'blogCategories',
                     'showTags',
                     'blogTags',
@@ -156,7 +156,7 @@ class LifecycleTest extends TestCase
                 'blogDetail',
                 [
                     'showAuthor',
-                    'showCategory',
+                    'showCategories',
                     'fullWidth',
                 ],
             ],

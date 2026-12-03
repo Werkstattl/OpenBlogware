@@ -28,20 +28,20 @@ export default {
             return this.repositoryFactory.create('tag');
         },
 
-        showTypeOptions() {
+        showCategoriesOptions() {
             return [
                 {
                     id: 1,
                     value: 'all',
                     label: this.$tc(
-                        'werkl-blog.elements.blog.config.showType.options.all'
+                        'werkl-blog.elements.blog.config.showCategories.options.all'
                     ),
                 },
                 {
                     id: 2,
                     value: 'select',
                     label: this.$tc(
-                        'werkl-blog.elements.blog.config.showType.options.select'
+                        'werkl-blog.elements.blog.config.showCategories.options.select'
                     ),
                 },
             ];

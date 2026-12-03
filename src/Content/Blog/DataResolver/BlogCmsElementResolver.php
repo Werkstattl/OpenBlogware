@@ -50,12 +50,12 @@ class BlogCmsElementResolver extends AbstractCmsElementResolver
             new FieldSorting('publishedAt', FieldSorting::DESCENDING)
         );
 
-        $showTypeConfig = $config->get('showType') ?? null;
+        $showCategoriesConfig = $config->get('showCategories') ?? null;
         $blogCategoriesConfig = null;
         $showTagsConfig = $config->get('showTags') ?? null;
         $blogTagsConfig = null;
 
-        if ($showTypeConfig !== null && $showTypeConfig->getValue() === 'select') {
+        if ($showCategoriesConfig !== null && $showCategoriesConfig->getValue() === 'select') {
             $blogCategoriesConfig = $config->get('blogCategories') ?? null;
         }
 
