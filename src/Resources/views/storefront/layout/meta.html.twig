@@ -6,14 +6,6 @@
     {% set metaImage = entry.media.url|striptags|trim %}
 {% endif %}
 
-{% block layout_head_meta_tags %}
-    {% if activeRoute == 'werkl.frontend.blog.detail' %}
-        <link rel="canonical" href="{{ seoUrl('werkl.frontend.blog.detail', { articleId: entry.id }) }}"/>
-    {% endif %}
-
-    {{ parent() }}
-{% endblock %}
-
 {% block layout_head_meta_tags_image_og %}{{ metaImage ?? parent() }}{% endblock %}
 
 {% block layout_head_meta_tags_image_twitter %}{{ metaImage ?? parent() }}{% endblock %}

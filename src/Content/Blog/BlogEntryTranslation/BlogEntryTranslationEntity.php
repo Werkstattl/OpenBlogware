@@ -27,6 +27,8 @@ class BlogEntryTranslationEntity extends TranslationEntity
 
     protected ?string $metaDescription = null;
 
+    protected ?string $canonical = null;
+
     public function getWerklBlogEntryId(): string
     {
         return $this->werklBlogEntryId;
@@ -105,5 +107,15 @@ class BlogEntryTranslationEntity extends TranslationEntity
     public function setMetaDescription(?string $metaDescription): void
     {
         $this->metaDescription = $metaDescription;
+    }
+
+    public function getCanonical(): ?string
+    {
+        return $this->canonical;
+    }
+
+    public function setCanonical(?string $canonical): void
+    {
+        $this->canonical = $canonical;
     }
 }

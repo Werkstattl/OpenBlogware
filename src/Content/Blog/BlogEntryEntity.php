@@ -28,6 +28,8 @@ class BlogEntryEntity extends Entity
 
     protected ?string $metaDescription = null;
 
+    protected ?string $canonical = null;
+
     protected bool $active;
 
     protected bool $detailTeaserImage;
@@ -102,6 +104,16 @@ class BlogEntryEntity extends Entity
     public function setMetaDescription(?string $metaDescription): void
     {
         $this->metaDescription = $metaDescription;
+    }
+
+    public function getCanonical(): ?string
+    {
+        return $this->canonical;
+    }
+
+    public function setCanonical(?string $canonical): void
+    {
+        $this->canonical = $canonical;
     }
 
     public function getAuthorId(): string

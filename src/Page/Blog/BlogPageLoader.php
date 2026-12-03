@@ -6,6 +6,7 @@ namespace Werkl\OpenBlogware\Page\Blog;
 use Shopware\Core\Content\Cms\CmsException;
 use Shopware\Core\Content\Cms\CmsPageEntity;
 use Shopware\Core\Content\Cms\SalesChannel\SalesChannelCmsPageLoaderInterface;
+use Shopware\Core\Content\Seo\SeoUrlPlaceholderHandlerInterface;
 use Shopware\Core\Framework\DataAbstractionLayer\EntityRepository;
 use Shopware\Core\Framework\DataAbstractionLayer\Exception\InconsistentCriteriaIdsException;
 use Shopware\Core\Framework\DataAbstractionLayer\Search\Criteria;
@@ -14,11 +15,11 @@ use Shopware\Core\System\SalesChannel\SalesChannelContext;
 use Shopware\Core\System\SystemConfig\SystemConfigException;
 use Shopware\Core\System\SystemConfig\SystemConfigService;
 use Shopware\Storefront\Page\GenericPageLoaderInterface;
-use Shopware\Storefront\Page\MetaInformation;
 use Symfony\Component\EventDispatcher\EventDispatcherInterface;
 use Symfony\Component\HttpFoundation\Request;
 use Werkl\OpenBlogware\Content\Blog\BlogEntryCollection;
 use Werkl\OpenBlogware\Content\Blog\BlogEntryEntity;
+use Werkl\OpenBlogware\Content\Blog\BlogSeoUrlRoute;
 use Werkl\OpenBlogware\Content\Blog\SalesChannel\BlogEntryActiveFilter;
 
 class BlogPageLoader
@@ -31,7 +32,8 @@ class BlogPageLoader
         private readonly GenericPageLoaderInterface $genericLoader,
         private readonly EventDispatcherInterface $eventDispatcher,
         private readonly SalesChannelCmsPageLoaderInterface $cmsPageLoader,
-        private readonly EntityRepository $blogRepository
+        private readonly EntityRepository $blogRepository,
+        private readonly SeoUrlPlaceholderHandlerInterface $seoUrlReplacer
     ) {
     }
 
@@ -64,24 +66,7 @@ class BlogPageLoader
         $page->setBlogEntry($blogEntry);
         $page->setCmsPage($detailCmsPage);
 
-        $metaInformation = $page->getMetaInformation();
-
-        if ($metaInformation instanceof MetaInformation) {
-            $metaTitle = $blogEntry->getTranslation('metaTitle') ?? $blogEntry->getTitle();
-            $metaDescription = $blogEntry->getTranslation('metaDescription') ?? $blogEntry->getTeaser();
-            $metaAuthor = $blogEntry->getBlogAuthor() ? $blogEntry->getBlogAuthor()->getFullName() : '';
-
-            \assert($metaTitle === null || \is_string($metaTitle));
-            \assert($metaDescription === null || \is_string($metaDescription));
-
-            $metaInformation->setMetaTitle($metaTitle ?? '');
-            $metaInformation->setMetaDescription($metaDescription ?? '');
-            $metaInformation->setAuthor($metaAuthor ?? '');
-
-            if ($blogEntry->getPublishedAt() > new \DateTime()) {
-                $metaInformation->setRobots('noindex');
-            }
-        }
+        $this->loadMetaData($page);
 
         $this->eventDispatcher->dispatch(new BlogPageLoadedEvent($page, $context, $request));
 
@@ -141,5 +126,37 @@ class BlogPageLoader
         }
 
         return $detailCmsPage;
+    }
+
+    private function loadMetaData(BlogPage $page): void
+    {
+        $metaInformation = $page->getMetaInformation();
+        $blogEntry = $page->getBlogEntry();
+
+        if ($metaInformation === null) {
+            return;
+        }
+
+        $metaAuthor = $blogEntry->getBlogAuthor() ? $blogEntry->getBlogAuthor()->getFullName() : '';
+        $metaTitle = $blogEntry->getTranslation('metaTitle') ?? $blogEntry->getTitle();
+        $metaDescription = $blogEntry->getTranslation('metaDescription') ?? $blogEntry->getTeaser();
+        $canonical = $blogEntry->getTranslation('canonical') ?? $blogEntry->getCanonical();
+
+        \assert($metaTitle === null || \is_string($metaTitle));
+        \assert($metaDescription === null || \is_string($metaDescription));
+        \assert($canonical === null || \is_string($canonical));
+
+        if ($canonical === null || $canonical === '') {
+            $canonical = $this->seoUrlReplacer->generate(BlogSeoUrlRoute::ROUTE_NAME, ['articleId' => $blogEntry->getId()]);
+        }
+
+        $metaInformation->setAuthor($metaAuthor ?? '');
+        $metaInformation->setMetaTitle($metaTitle ?? '');
+        $metaInformation->setMetaDescription($metaDescription ?? '');
+        $metaInformation->setCanonical($canonical);
+
+        if ($blogEntry->getPublishedAt() > new \DateTime()) {
+            $metaInformation->setRobots('noindex');
+        }
     }
 }

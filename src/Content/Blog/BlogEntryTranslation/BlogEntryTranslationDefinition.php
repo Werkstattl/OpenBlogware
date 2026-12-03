@@ -46,6 +46,7 @@ class BlogEntryTranslationDefinition extends EntityTranslationDefinition
             new StringField('teaser', 'teaser'),
             new StringField('meta_title', 'metaTitle'),
             new StringField('meta_description', 'metaDescription'),
+            new StringField('canonical', 'canonical'),
             (new CustomFields())->addFlags(new ApiAware()),
         ]);
     }
