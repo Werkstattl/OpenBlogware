@@ -9,6 +9,7 @@ use Shopware\Core\Content\Cms\CmsException;
 use Shopware\Core\Content\Cms\CmsPageCollection;
 use Shopware\Core\Content\Cms\CmsPageEntity;
 use Shopware\Core\Content\Cms\SalesChannel\SalesChannelCmsPageLoaderInterface;
+use Shopware\Core\Content\Seo\SeoUrlPlaceholderHandlerInterface;
 use Shopware\Core\Framework\DataAbstractionLayer\EntityRepository;
 use Shopware\Core\Framework\DataAbstractionLayer\Search\EntitySearchResult;
 use Shopware\Core\Framework\Routing\RoutingException;
@@ -47,6 +48,8 @@ class BlogPageLoaderTest extends TestCase
 
     private SalesChannelContext $salesChannelContext;
 
+    private SeoUrlPlaceholderHandlerInterface $seoUrlReplacer;
+
     protected function setUp(): void
     {
         $this->systemConfigService = $this->createMock(SystemConfigService::class);
@@ -54,6 +57,7 @@ class BlogPageLoaderTest extends TestCase
         $this->cmsPageLoader = $this->createMock(SalesChannelCmsPageLoaderInterface::class);
         $this->eventDispatcher = $this->createMock(EventDispatcherInterface::class);
         $this->blogRepository = new FakeEntityRepository(new BlogEntryDefinition());
+        $this->seoUrlReplacer = $this->createMock(SeoUrlPlaceholderHandlerInterface::class);
 
         $this->salesChannelContext = $this->getSaleChannelContext($this);
 
@@ -63,6 +67,7 @@ class BlogPageLoaderTest extends TestCase
             $this->eventDispatcher,
             $this->cmsPageLoader,
             $this->blogRepository,
+            $this->seoUrlReplacer
         );
     }
 
