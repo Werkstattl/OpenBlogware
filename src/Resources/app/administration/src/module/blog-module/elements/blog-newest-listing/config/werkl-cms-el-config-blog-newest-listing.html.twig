@@ -24,17 +24,17 @@
     />
     {% endblock %}
 
-    {% block werkl_cms_element_blog_newest_listing_config_show_type %}
+    {% block werkl_cms_element_blog_newest_listing_config_show_categories %}
     <mt-select
-        v-model="element.config.showType.value"
-        :options="showTypeOptions"
-        :label="$tc('werkl-blog.elements.blogNewestListing.config.showType.label')"
+        v-model="element.config.showCategories.value"
+        :options="showCategoriesOptions"
+        :label="$tc('werkl-blog.elements.blogNewestListing.config.showCategories.label')"
     />
     {% endblock %}
 
     {% block werkl_cms_element_blog_newest_listing_config_blog_categories %}
     <werkl-blog-category-tree-field
-        v-if="element.config.showType.value === 'select'"
+        v-if="element.config.showCategories.value === 'select'"
         :categories-collection="blogCategoryCollection"
         :label="$tc('werkl-blog.elements.blogNewestListing.config.blogCategories.label')"
         :placeholder="$tc('werkl-blog.elements.blogNewestListing.config.blogCategories.placeholder')"

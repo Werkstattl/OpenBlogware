@@ -101,13 +101,13 @@
                             "all": "Alle",
                             "select": "Filter auswählen",
                             "filter": {
-                                "category": "Zeige Kategorie Filter",
-                                "author": "Zeige Autor Filter"
+                                "category": "Zeige Kategorie-Filter",
+                                "author": "Zeige Autor-Filter"
                             }
                         }
                     },
-                    "showType": {
-                        "label": "Kategorien",
+                    "showCategories": {
+                        "label": "Kategorien anzeigen",
                         "options": {
                             "all": "Alle",
                             "select": "Kategorien auswählen"
@@ -147,7 +147,7 @@
                     "showMeta": {
                         "label": "Detail Ansicht Meta Informationen",
                         "showAuthor": "Zeige Autor",
-                        "showCategory": "Zeige Kategorie",
+                        "showCategories": "Zeige Kategorien",
                         "fullWidth": "Volle Breite"
                     }
                 },
@@ -161,8 +161,8 @@
                 "config": {
                     "itemCount": "Anzahl der Artikel",
                     "offsetCount": "Überspringe Artikel",
-                    "showType": {
-                        "label": "Typ anzeigen",
+                    "showCategories": {
+                        "label": "Kategorien anzeigen",
                         "options": {
                             "all": "Alle",
                             "select": "Kategorien auswählen"

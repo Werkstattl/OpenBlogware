@@ -15,7 +15,7 @@ Shopware.Service('cmsService').registerCmsElement({
             source: 'static',
             value: 5,
         },
-        showType: {
+        showCategories: {
             source: 'static',
             value: 'all',
         },

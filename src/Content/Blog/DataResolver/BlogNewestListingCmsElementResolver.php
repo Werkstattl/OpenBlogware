@@ -76,10 +76,10 @@ class BlogNewestListingCmsElementResolver extends AbstractCmsElementResolver
             'tags',
         ]);
 
-        $showTypeConfig = $config->get('showType') ?? null;
+        $showCategoriesConfig = $config->get('showCategories') ?? null;
         $blogCategoriesConfig = null;
 
-        if ($showTypeConfig !== null && $showTypeConfig->getValue() === 'select') {
+        if ($showCategoriesConfig !== null && $showCategoriesConfig->getValue() === 'select') {
             $blogCategoriesConfig = $config->get('blogCategories') ?? null;
         }
 
