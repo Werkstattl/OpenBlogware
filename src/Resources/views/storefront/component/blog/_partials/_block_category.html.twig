@@ -5,10 +5,8 @@
     {% endfor %}
     <figure class="werkl-category figure">
         <figcaption class="figure-caption">{% sw_icon 'folder-thumbnail' style { size: 'sm' } %}
-            <span
-                data-toggle="tooltip"
-                title="{{ 'werkl-blog.detail.meta.category'|trans|striptags }}"
-            >
+            <span title="{{ 'werkl-blog.detail.meta.category'|trans|striptags }}"
+                  data-bs-toggle="tooltip">
                 {{ categoriesName|join(', ') }}
             </span>
         </figcaption>
