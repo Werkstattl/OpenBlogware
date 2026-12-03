@@ -14,11 +14,11 @@ Shopware.Service('cmsService').registerCmsElement({
     configComponent: 'sw-cms-el-config-blog-detail',
     previewComponent: 'werkl-blog-el-blog-detail-preview',
     defaultConfig: {
-        showCategory: {
+        showAuthor: {
             source: 'static',
             value: true,
         },
-        showAuthor: {
+        showCategory: {
             source: 'static',
             value: true,
         },

@@ -61,7 +61,6 @@ class Lifecycle
             'name' => 'Blog Listing',
             'sections' => [
                 [
-                    'id' => Uuid::randomHex(),
                     'type' => 'default',
                     'position' => 0,
                     'blocks' => [
@@ -69,7 +68,40 @@ class Lifecycle
                             'position' => 1,
                             'type' => 'blog-listing',
                             'slots' => [
-                                ['type' => 'blog', 'slot' => 'listing'],
+                                [
+                                    'type' => 'blog',
+                                    'slot' => 'listing',
+                                    'config' => [
+                                        'paginationCount' => [
+                                            'source' => 'static',
+                                            'value' => 5,
+                                        ],
+                                        'showType' => [
+                                            'source' => 'static',
+                                            'value' => 'all',
+                                        ],
+                                        'blogCategories' => [
+                                            'source' => 'static',
+                                            'value' => [],
+                                        ],
+                                        'showTags' => [
+                                            'source' => 'static',
+                                            'value' => 'all',
+                                        ],
+                                        'blogTags' => [
+                                            'source' => 'static',
+                                            'value' => [],
+                                        ],
+                                        'showAuthorFilter' => [
+                                            'source' => 'static',
+                                            'value' => true,
+                                        ],
+                                        'showCategoryFilter' => [
+                                            'source' => 'static',
+                                            'value' => true,
+                                        ],
+                                    ],
+                                ],
                             ],
                         ],
                     ],
@@ -89,7 +121,6 @@ class Lifecycle
             'name' => 'Blog Detail',
             'sections' => [
                 [
-                    'id' => Uuid::randomHex(),
                     'type' => 'default',
                     'position' => 0,
                     'blocks' => [
@@ -97,7 +128,24 @@ class Lifecycle
                             'position' => 1,
                             'type' => 'blog-detail',
                             'slots' => [
-                                ['type' => 'blog-detail', 'slot' => 'blogDetail'],
+                                [
+                                    'type' => 'blog-detail',
+                                    'slot' => 'blogDetail',
+                                    'config' => [
+                                        'showAuthor' => [
+                                            'source' => 'static',
+                                            'value' => true,
+                                        ],
+                                        'showCategory' => [
+                                            'source' => 'static',
+                                            'value' => true,
+                                        ],
+                                        'fullWidth' => [
+                                            'source' => 'static',
+                                            'value' => false,
+                                        ],
+                                    ],
+                                ],
                             ],
                         ],
                     ],

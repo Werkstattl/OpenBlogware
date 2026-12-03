@@ -40,17 +40,18 @@ class LifecycleTest extends TestCase
      * @throws \ReflectionException
      */
     #[DataProvider('getCmsPageTestData')]
-    public function testCmsPageData(string $method, string $blockType, string $slotType, string $slotName): void
+    public function testCmsPageData(string $method, string $blockType, string $slotType, string $slotName, array $slotConfigKeys): void
     {
-        $blogListingCmsPageId = '12345678901234567890123456789012';
+        $cmsPageId = '12345678901234567890123456789012';
         $reflectionClass = new \ReflectionClass(Lifecycle::class);
         $reflectionMethod = $reflectionClass->getMethod($method);
         $reflectionMethod->setAccessible(true);
-        $actualResult = $reflectionMethod->invokeArgs($this->lifeCircle, [$blogListingCmsPageId]);
+        $actualResult = $reflectionMethod->invokeArgs($this->lifeCircle, [$cmsPageId]);
 
         static::assertIsArray($actualResult);
 
         static::assertArrayHasKey('id', $actualResult);
+        static::assertSame($cmsPageId, $actualResult['id']);
         static::assertArrayHasKey('type', $actualResult);
         static::assertArrayHasKey('name', $actualResult);
         static::assertArrayHasKey('sections', $actualResult);
@@ -58,7 +59,6 @@ class LifecycleTest extends TestCase
 
         $actualSections = $actualResult['sections'];
         static::assertCount(1, $actualSections);
-        static::assertArrayHasKey('id', $actualSections[0]);
         static::assertArrayHasKey('type', $actualSections[0]);
         static::assertArrayHasKey('position', $actualSections[0]);
         static::assertArrayHasKey('blocks', $actualSections[0]);
@@ -79,6 +79,15 @@ class LifecycleTest extends TestCase
         static::assertArrayHasKey('slot', $actualSlots[0]);
         static::assertSame($slotType, $actualSlots[0]['type']);
         static::assertSame($slotName, $actualSlots[0]['slot']);
+        static::assertArrayHasKey('config', $actualSlots[0]);
+        static::assertIsArray($actualSlots[0]['config']);
+
+        foreach ($slotConfigKeys as $key) {
+            static::assertArrayHasKey($key, $actualSlots[0]['config']);
+            static::assertIsArray($actualSlots[0]['config'][$key]);
+            static::assertArrayHasKey('source', $actualSlots[0]['config'][$key]);
+            static::assertArrayHasKey('value', $actualSlots[0]['config'][$key]);
+        }
     }
 
     /**
@@ -130,12 +139,26 @@ class LifecycleTest extends TestCase
                 'blog-listing',
                 'blog',
                 'listing',
+                [
+                    'paginationCount',
+                    'showType',
+                    'blogCategories',
+                    'showTags',
+                    'blogTags',
+                    'showAuthorFilter',
+                    'showCategoryFilter',
+                ],
             ],
             'Test method createBlogDetailCmsPageData' => [
                 'createBlogDetailCmsPageData',
                 'blog-detail',
                 'blog-detail',
                 'blogDetail',
+                [
+                    'showAuthor',
+                    'showCategory',
+                    'fullWidth',
+                ],
             ],
         ];
     }

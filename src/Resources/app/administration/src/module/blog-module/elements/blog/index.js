@@ -19,14 +19,6 @@ Shopware.Service('cmsService').registerCmsElement({
             source: 'static',
             value: 'all',
         },
-        showCategoryFilter: {
-            source: 'static',
-            value: true,
-        },
-        showAuthorFilter: {
-            source: 'static',
-            value: true,
-        },
         blogCategories: {
             source: 'static',
             value: [],
@@ -44,6 +36,14 @@ Shopware.Service('cmsService').registerCmsElement({
             entity: {
                 name: 'tag',
             },
+        },
+        showAuthorFilter: {
+            source: 'static',
+            value: true,
+        },
+        showCategoryFilter: {
+            source: 'static',
+            value: true,
         },
     },
     collect: Shopware.Service('cmsService').getCollectFunction(),
