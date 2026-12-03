@@ -30,6 +30,10 @@
                 "metaDescription": {
                     "label": "Meta Beschreibung",
                     "placeholder": "Meta Beschreibung eingeben ..."
+                },
+                "canonical": {
+                    "label": "Canonical URL",
+                    "placeholder": "Canonical URL eingeben ..."
                 }
             },
             "sidebar": {

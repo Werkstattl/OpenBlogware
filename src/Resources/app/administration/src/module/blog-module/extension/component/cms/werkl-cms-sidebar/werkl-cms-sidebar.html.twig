@@ -227,6 +227,14 @@
                     :placeholder="$tc('werkl-blog.detail.serp.metaDescription.placeholder')"
                 />
                 {% endblock %}
+
+                {% block werkl_blog_cms_sidebar_page_serp_canonical_field %}
+                    <mt-url-field
+                        v-model="blog.canonical"
+                        :label="$tc('werkl-blog.detail.serp.canonical.label')"
+                        :placeholder="$tc('werkl-blog.detail.serp.canonical.placeholder')"
+                    />
+                {% endblock %}
             </div>
         </template>
         {% endblock %}
