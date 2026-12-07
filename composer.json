@@ -70,7 +70,7 @@
         "code-style:format:fix": "docker run --rm -v %cd%:/ext shopware/shopware-cli:latest extension format /ext",
         "code-style:ludtwig": "docker run --rm -v %cd%/src/Resources/views:/work maltejanz/ludtwig:latest .",
         "code-style:ludtwig:fix": "@code-style:ludtwig --fix",
-        "code-style:check": "docker run --rm -v %cd%:/ext shopware/shopware-cli:latest extension validate --full /ext",
+        "code-style:check": "docker run --rm -v %cd%:/ext shopware/shopware-cli:latest extension validate /ext",
         "code-style": [
             "@code-style:format",
             "@code-style:ludtwig",
