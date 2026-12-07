@@ -1,3 +1,24 @@
+# 5.4.0
+- Breaking: The unused `content` field of blog entries has been removed from the database and entity/definition [#101](https://github.com/Werkstattl/OpenBlogware/pull/101)
+- Breaking: Renamed some misleading CMS element configurations to better reflect their purpose [#114](https://github.com/Werkstattl/OpenBlogware/pull/114):
+  - Element `blog`: `showType` --> `showCategories`
+  - Element `blog-detail`: `showCategory` --> `showCategories`
+  - Element `blog-newest-listing`: `showType` --> `showCategories`
+- Breaking: Coming with the change mentioned above, some Administration blocks have been renamed [#114](https://github.com/Werkstattl/OpenBlogware/pull/114):
+  - `werkl-cms-el-config-blog.html.twig`: `werkl_cms_element_blog_config_show_type` --> `werkl_cms_element_blog_config_show_categories`
+  - `werkl-cms-el-config-blog-detail.html.twig`: `werkl_cms_element_blog_detail_config_meta_show_category ` --> `werkl_cms_element_blog_detail_config_meta_show_categories`
+  - `werkl-cms-el-config-blog-newest-listing.html.twig`: `werkl_cms_element_blog_newest_listing_config_show_type` --> `werkl_cms_element_blog_newest_listing_config_show_categories`
+- Breaking: Moved the blog entry publish date in `cms-element-blog-detail.html.twig` into the blog meta section underneath the blog title. The old block `page_product_detail_review_item_info_date` has been removed and a new block `werkl_blog_detail_article_meta_publish_date` has been added. [#113](https://github.com/Werkstattl/OpenBlogware/pull/113)
+- Added the possibility to add a custom canonical URL for blog entries [#116](https://github.com/Werkstattl/OpenBlogware/pull/116)
+- Added the possibility to prevent blog entries from being indexed by search engines and being excluded from the RSS feed [#117](https://github.com/Werkstattl/OpenBlogware/pull/117)
+- Added a new configuration to the `blog-detail` CMS element to show blog entry tags in the meta section underneath the blog title [#107](https://github.com/Werkstattl/OpenBlogware/pull/107)
+- Changed all checkbox components to switch components in the Administration [#108](https://github.com/Werkstattl/OpenBlogware/pull/108)
+- Changed the icon for categories in the blog detail meta section to better match the overall design [#112](https://github.com/Werkstattl/OpenBlogware/pull/112)
+- Improved some Administration snippet translations [#115](https://github.com/Werkstattl/OpenBlogware/pull/115)
+- Fixed: The SEO URL template settings page can be saved again when changing the template for blog entries and no blog entries exist [#100](https://github.com/Werkstattl/OpenBlogware/pull/100)
+- Fixed: The initial CMS element configuration for the default blog listing and blog detail CMS page is now correctly added on plugin installation [#106](https://github.com/Werkstattl/OpenBlogware/pull/106)
+- Fixed: The tooltips in the blog detail meta section are displayed again and spacing between the meta items has been corrected [#109](https://github.com/Werkstattl/OpenBlogware/pull/109) [#110](https://github.com/Werkstattl/OpenBlogware/pull/110) [#111](https://github.com/Werkstattl/OpenBlogware/pull/111)
+
 # 5.3.5
 
 - Duplicating a blog entry now copies its tags. [#98](https://github.com/Werkstattl/OpenBlogware/pull/98)
