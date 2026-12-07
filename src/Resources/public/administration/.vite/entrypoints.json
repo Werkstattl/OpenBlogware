@@ -1,0 +1,65 @@
+{
+  "base": "/bundles/werklopenblogware/administration/",
+  "entryPoints": {
+    "werkl-open-blogware": {
+      "css": [],
+      "dynamic": [
+        "/bundles/werklopenblogware/administration/assets/index-DKY_k-Yo.js",
+        "/bundles/werklopenblogware/administration/assets/index-BYJPO9u1.js",
+        "/bundles/werklopenblogware/administration/assets/index-DtQDvWrZ.js",
+        "/bundles/werklopenblogware/administration/assets/index-CBacKxT4.js",
+        "/bundles/werklopenblogware/administration/assets/index-BtyE0l3H.js",
+        "/bundles/werklopenblogware/administration/assets/index-CDGr_5Ao.js",
+        "/bundles/werklopenblogware/administration/assets/index-DqUpIFkT.js",
+        "/bundles/werklopenblogware/administration/assets/index-Bek1xfeK.js",
+        "/bundles/werklopenblogware/administration/assets/index-DWSRdTlC.js",
+        "/bundles/werklopenblogware/administration/assets/index-BeUHZwXb.js",
+        "/bundles/werklopenblogware/administration/assets/index-dKJq6jE-.js",
+        "/bundles/werklopenblogware/administration/assets/index-BW_z9cil.js",
+        "/bundles/werklopenblogware/administration/assets/index-DdoRo4Ou.js",
+        "/bundles/werklopenblogware/administration/assets/index-CXRHgHyf.js",
+        "/bundles/werklopenblogware/administration/assets/index-DkRXdN_W.js",
+        "/bundles/werklopenblogware/administration/assets/index-kPQFIu3H.js",
+        "/bundles/werklopenblogware/administration/assets/index-BEw4iirM.js",
+        "/bundles/werklopenblogware/administration/assets/index-Eha8tcgW.js",
+        "/bundles/werklopenblogware/administration/assets/index-DY-C0EkH.js",
+        "/bundles/werklopenblogware/administration/assets/index-DnhQa9HV.js",
+        "/bundles/werklopenblogware/administration/assets/index-DCQyK93e.js",
+        "/bundles/werklopenblogware/administration/assets/index-xeGWX2Ua.js",
+        "/bundles/werklopenblogware/administration/assets/index-CWf5EW60.js",
+        "/bundles/werklopenblogware/administration/assets/index-D5qeetYG.js",
+        "/bundles/werklopenblogware/administration/assets/index-TqSp5TQ_.js",
+        "/bundles/werklopenblogware/administration/assets/index-Cmc6vYJK.js",
+        "/bundles/werklopenblogware/administration/assets/index-HidWBeqY.js",
+        "/bundles/werklopenblogware/administration/assets/index-CFjEF2qj.js",
+        "/bundles/werklopenblogware/administration/assets/index-rxVWeauB.js",
+        "/bundles/werklopenblogware/administration/assets/index-DVBEmSK5.js",
+        "/bundles/werklopenblogware/administration/assets/index-V4z8aTJ_.js",
+        "/bundles/werklopenblogware/administration/assets/index-B1VMVOxB.js",
+        "/bundles/werklopenblogware/administration/assets/index-DDWmOMfe.js",
+        "/bundles/werklopenblogware/administration/assets/index-DUuvilU3.js",
+        "/bundles/werklopenblogware/administration/assets/index-CfV8g8fI.js",
+        "/bundles/werklopenblogware/administration/assets/index-D6V-0Sx3.js",
+        "/bundles/werklopenblogware/administration/assets/index-DYcY17ja.js",
+        "/bundles/werklopenblogware/administration/assets/index-Cxmxn72b.js",
+        "/bundles/werklopenblogware/administration/assets/index-_TB058Wl.js",
+        "/bundles/werklopenblogware/administration/assets/index-FHGQltyk.js",
+        "/bundles/werklopenblogware/administration/assets/index-FGYcmUL_.js"
+      ],
+      "js": [
+        "/bundles/werklopenblogware/administration/assets/werkl-open-blogware-D2MgRWAw.js"
+      ],
+      "legacy": false,
+      "preload": []
+    }
+  },
+  "legacy": false,
+  "metadatas": {},
+  "version": [
+    "7.1.0",
+    7,
+    1,
+    0
+  ],
+  "viteServer": null
+}
