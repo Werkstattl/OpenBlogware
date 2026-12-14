@@ -112,7 +112,10 @@
             "blog": {
                 "label": "Blog listing",
                 "config": {
-                    "paginationCount": "Number of blog entries per page",
+                    "paginationCount": {
+                        "label": "Number of blog entries per page",
+                        "helpText": "Enter the value <b>0</b> to display all blog entries and disable pagination."
+                    },
                     "showCategories": {
                         "label": "Show categories",
                         "options": {
