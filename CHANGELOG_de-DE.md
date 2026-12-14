@@ -1,3 +1,12 @@
+# 5.5.0
+- Die Möglichkeit, die Paginierung im `blog-listing` CMS-Element zu deaktivieren, wurde hinzugefügt [#119](https://github.com/Werkstattl/OpenBlogware/pull/119)
+- Die Möglichkeit, den Tag-Filter im `blog-listing` CMS-Element ein- oder auszuschalten, wurde hinzugefügt [#120](https://github.com/Werkstattl/OpenBlogware/pull/120)
+- Mehrere Konfigurationseinstellungen wurden hinzugefügt, um die Meta-Informationen von Blogeinträgen unterhalb des Titels in der `blog`-Box anzuzeigen, die in Blog-Listings verwendet wird [#122](https://github.com/Werkstattl/OpenBlogware/pull/122)
+- Ein optionaler "Weiterlesen"-Button wurde hinzugefügt und der Teaser-Textabbruch in der `blog`-Box, die in Blog-Listings verwendet wird, wurde verbessert [#123](https://github.com/Werkstattl/OpenBlogware/pull/123)
+- Eine neue Konfigurationseinstellung wurde hinzugefügt, um den anonymen Autor im Storefront auszublenden [#124](https://github.com/Werkstattl/OpenBlogware/pull/124)
+- Einige Übersetzungen von Administration-Snippets wurden verbessert [#118](https://github.com/Werkstattl/OpenBlogware/pull/118)
+- Behoben: Der Anzeigename des Autors fällt nun konsistent auf den vollständigen Namen zurück, wenn der Anzeigename nicht gesetzt ist [#125](https://github.com/Werkstattl/OpenBlogware/pull/125)
+
 # 5.4.0
 - Breaking: Das ungenutzte `content` Feld von Blogeinträgen wurde aus der Datenbank und der Entität/Definition entfernt [#101](https://github.com/Werkstattl/OpenBlogware/pull/101)
 - Breaking: Einige irreführende CMS-Element-Konfigurationen wurden umbenannt, um ihren Zweck besser widerzuspiegeln [#114](https://github.com/Werkstattl/OpenBlogware/pull/114):

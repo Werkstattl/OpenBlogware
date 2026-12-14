@@ -1,3 +1,12 @@
+# 5.5.0
+- Added the possibility to disable pagination in the `blog-listing` CMS element [#119](https://github.com/Werkstattl/OpenBlogware/pull/119)
+- Added the possibility to toggle the tag filter in the `blog-listing` CMS element [#120](https://github.com/Werkstattl/OpenBlogware/pull/120)
+- Added multiple configuration settings to show blog entry meta information below the title in the `blog` box used in blog listings [#122](https://github.com/Werkstattl/OpenBlogware/pull/122)
+- Added optional read more button and improved teaser cut off in the `blog` box used in blog listings [#123](https://github.com/Werkstattl/OpenBlogware/pull/123)
+- Added a new configuration setting to hide the anonymous author in the Storefront [#124](https://github.com/Werkstattl/OpenBlogware/pull/124)
+- Improved some Administration snippet translations [#118](https://github.com/Werkstattl/OpenBlogware/pull/118)
+- Fixed: The author display name now consistently falls back to the full name if the display name is not set [#125](https://github.com/Werkstattl/OpenBlogware/pull/125)
+
 # 5.4.0
 - Breaking: The unused `content` field of blog entries has been removed from the database and entity/definition [#101](https://github.com/Werkstattl/OpenBlogware/pull/101)
 - Breaking: Renamed some misleading CMS element configurations to better reflect their purpose [#114](https://github.com/Werkstattl/OpenBlogware/pull/114):
