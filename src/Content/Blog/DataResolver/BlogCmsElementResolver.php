@@ -74,15 +74,11 @@ class BlogCmsElementResolver extends AbstractCmsElementResolver
         }
 
         $request = $resolverContext->getRequest();
-        $limit = 1;
-
         $paginationCountConfig = $config->get('paginationCount') ?? null;
 
         if ($paginationCountConfig !== null && $paginationCountConfig->getValue()) {
-            $limit = (int) $paginationCountConfig->getValue();
+            $this->handlePagination((int) $paginationCountConfig->getValue(), $request, $criteria);
         }
-
-        $this->handlePagination($limit, $request, $criteria);
 
         $this->eventDispatcher->dispatch(
             new BlogMainFilterEvent($request, $criteria, $context),

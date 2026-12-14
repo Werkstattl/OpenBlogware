@@ -1,5 +1,4 @@
-{% set currentPage = ((searchResult.criteria.offset + 1) / searchResult.criteria.limit )|round(0, 'ceil') %}
-{% set paginationConfig = { page: currentPage }|json_encode %}
+{% set paginationConfig = { page: searchResult.page } %}
 
 {% set listingPagination = {
     params: params,
@@ -13,7 +12,7 @@
 {% block werkl_blog_listing %}
     <div class="cms-element-product-listing-wrapper"
          data-listing-pagination="true"
-         data-listing-pagination-options="{{ paginationConfig }}"
+         data-listing-pagination-options="{{ paginationConfig|json_encode }}"
          data-listing="true"
          data-listing-options="{{ listingPagination|json_encode }}">
 
@@ -21,12 +20,14 @@
             {% if searchResult.total > 0 %}
                 <div class="cms-element-werkl-blog-listing-actions row justify-content-between">
                     {% block werkl_block_pagination %}
-                        <div class="col-md-auto">
-                            {% sw_include '@Storefront/storefront/component/pagination.html.twig' with {
-                                entities: searchResult,
-                                criteria: searchResult.criteria
-                            } %}
-                        </div>
+                        {% if searchResult.limit !== null %}
+                            <div class="col-md-auto">
+                                {% sw_include '@Storefront/storefront/component/pagination.html.twig' with {
+                                    entities: searchResult,
+                                    paginationLocation: 'top'
+                                } %}
+                            </div>
+                        {% endif %}
                     {% endblock %}
                 </div>
             {% endif %}

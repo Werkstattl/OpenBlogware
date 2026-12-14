@@ -5,10 +5,11 @@
         v-model="element.config.paginationCount.value"
         number-type="int"
         :allow-empty="false"
-        :min="1"
+        :min="0"
         :max="null"
         :digits="2"
-        :label="$tc('werkl-blog.elements.blog.config.paginationCount')"
+        :label="$tc('werkl-blog.elements.blog.config.paginationCount.label')"
+        :help-text="$tc('werkl-blog.elements.blog.config.paginationCount.helpText')"
     />
     {% endblock %}
 

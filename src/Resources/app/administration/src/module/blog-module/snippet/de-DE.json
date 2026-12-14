@@ -112,7 +112,10 @@
             "blog": {
                 "label": "Blog Listing",
                 "config": {
-                    "paginationCount": "Anzahl der Blogeinträge pro Seite",
+                    "paginationCount": {
+                        "label": "Anzahl der Blogeinträge pro Seite",
+                        "helpText": "Gib den Wert <b>0</b> ein, um alle Blogeinträge anzuzeigen und die Paginierung zu deaktivieren."
+                    },
                     "showCategories": {
                         "label": "Kategorien anzeigen",
                         "options": {
