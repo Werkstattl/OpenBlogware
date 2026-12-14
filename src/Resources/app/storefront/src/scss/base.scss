@@ -12,9 +12,15 @@
         height: 250px;
     }
 
-    .card-text {
-        height: 85px;
+    .blog-teaser {
+        height: 7.5rem;
+        font-size: $font-size-base;
+        line-height: $line-height-base;
         overflow: hidden;
+        text-overflow: ellipsis;
+        display: -webkit-box;
+        -webkit-line-clamp: 5;
+        -webkit-box-orient: vertical;
     }
 
     .card-footer {

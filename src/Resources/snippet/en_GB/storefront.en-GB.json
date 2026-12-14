@@ -20,6 +20,7 @@
             }
         },
         "box": {
+            "readMore": "Read more",
             "author": {
                 "countEntries": "{0} No entries | {1} 1 entry | ]1,Inf[ %count% entries"
             }

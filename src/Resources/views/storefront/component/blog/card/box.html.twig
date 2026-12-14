@@ -1,4 +1,5 @@
 {% block werkl_blog_card %}
+    {% set showTeaser = article.translated.teaser is not empty %}
     {% set categoryClasses = '' %}
 
     {% if article.blogCategories.elements|length > 0 %}
@@ -94,8 +95,17 @@
                 </div>
 
                 {% block werkl_blog_card_teaser %}
-                    {% if article.translated.teaser is not empty %}
-                        <p class="card-text font-size-small mb-0">{{ article.translated.teaser }}</p>
+                    {% if showTeaser %}
+                        <p class="blog-teaser mb-0">{{ article.translated.teaser }}</p>
+                    {% endif %}
+                {% endblock %}
+
+                {% block werkl_blog_card_read_more %}
+                    {% if config('WerklOpenBlogware.config.displayReadMoreButton') %}
+                        <a href="{{ seoUrl('werkl.frontend.blog.detail', { articleId: article.id }) }}"
+                           class="btn btn-outline-primary btn-sm{% if showTeaser %} mt-3{% endif %}">
+                            {{ 'werkl-blog.box.readMore'|trans|sw_sanitize }}
+                        </a>
                     {% endif %}
                 {% endblock %}
             </div>
