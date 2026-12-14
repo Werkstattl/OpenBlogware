@@ -194,6 +194,7 @@
 
         <service id="Werkl\OpenBlogware\Content\Blog\Subscriber\BlogSubscriber" >
             <argument type="service" id="media.repository"/>
+            <argument type="service" id="Shopware\Core\System\SystemConfig\SystemConfigService"/>
 
             <tag name="kernel.event_subscriber" />
         </service>

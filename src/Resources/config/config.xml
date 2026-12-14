@@ -2,14 +2,21 @@
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/shopware/platform/master/src/Core/System/SystemConfig/Schema/config.xsd">
     <card>
-        <title>CMS page blog detail assignment</title>
-        <title lang="de-DE">CMS Seite Detail Ansicht zuweisen</title>
+        <title>General</title>
+        <title lang="de-DE">Allgemein</title>
+
+        <input-field type="bool">
+            <name>hideAnonymousAuthor</name>
+            <label>Hide anonymous author</label>
+            <label lang="de-DE">Anonymen Autor ausblenden</label>
+            <defaultValue>false</defaultValue>
+        </input-field>
 
         <component name="sw-entity-single-select">
             <name>cmsBlogDetailPage</name>
             <entity>cms_page</entity>
-            <title>Choose a CMS page for the blog detail page</title>
-            <title lang="de-DE">Wähle eine CMS Seite für die Blog Detail Ansicht aus</title>
+            <label>Choose a CMS page for the blog detail page</label>
+            <label lang="de-DE">Wähle eine CMS Seite für die Blog Detail Ansicht aus</label>
         </component>
     </card>
 

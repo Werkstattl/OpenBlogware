@@ -14,20 +14,27 @@ use Shopware\Core\Framework\DataAbstractionLayer\Search\Aggregation\Bucket\Filte
 use Shopware\Core\Framework\DataAbstractionLayer\Search\Aggregation\Metric\EntityAggregation;
 use Shopware\Core\Framework\DataAbstractionLayer\Search\Criteria;
 use Shopware\Core\Framework\DataAbstractionLayer\Search\Filter\EqualsAnyFilter;
+use Shopware\Core\Framework\DataAbstractionLayer\Search\Filter\EqualsFilter;
+use Shopware\Core\Framework\DataAbstractionLayer\Search\Filter\NotFilter;
+use Shopware\Core\System\SalesChannel\SalesChannelContext;
+use Shopware\Core\System\SystemConfig\SystemConfigService;
 use Symfony\Component\EventDispatcher\EventSubscriberInterface;
 use Symfony\Component\HttpFoundation\Request;
 use Werkl\OpenBlogware\Content\Blog\BlogEntryDefinition;
 use Werkl\OpenBlogware\Content\Blog\BlogEntryEntity;
 use Werkl\OpenBlogware\Content\Blog\Events\BlogListingFilterBuildEvent;
 use Werkl\OpenBlogware\Content\Blog\Events\BlogMainFilterEvent;
+use Werkl\OpenBlogware\WerklOpenBlogware;
 
 class BlogSubscriber implements EventSubscriberInterface
 {
     /**
      * @param EntityRepository<MediaCollection> $mediaRepository
      */
-    public function __construct(private readonly EntityRepository $mediaRepository)
-    {
+    public function __construct(
+        private readonly EntityRepository $mediaRepository,
+        private readonly SystemConfigService $systemConfigService
+    ) {
     }
 
     public static function getSubscribedEvents(): array
@@ -81,7 +88,7 @@ class BlogSubscriber implements EventSubscriberInterface
 
         $request = $event->getRequest();
 
-        $filters = $this->getFilters($request);
+        $filters = $this->getFilters($request, $event->getSalesChannelContext());
         $aggregations = $this->getAggregations($request, $filters);
 
         foreach ($aggregations as $aggregation) {
@@ -141,11 +148,11 @@ class BlogSubscriber implements EventSubscriberInterface
         return $aggregations;
     }
 
-    private function getFilters(Request $request): FilterCollection
+    private function getFilters(Request $request, SalesChannelContext $context): FilterCollection
     {
         $filters = new FilterCollection();
         $filters->add($this->getCategoriesFilter($request));
-        $filters->add($this->getAuthorsFilter($request));
+        $filters->add($this->getAuthorsFilter($request, $context));
         $filters->add($this->getTagsFilter($request));
 
         return $filters;
@@ -166,16 +173,28 @@ class BlogSubscriber implements EventSubscriberInterface
         );
     }
 
-    private function getAuthorsFilter(Request $request): Filter
+    private function getAuthorsFilter(Request $request, SalesChannelContext $context): Filter
     {
         $ids = $this->getFilterByCustomIds('authors', $request);
+        $aggregation = new EntityAggregation('authors', 'authorId', 'werkl_blog_author');
+        $hideAnonymousAuthor = $this->systemConfigService->get('WerklOpenBlogware.config.hideAnonymousAuthor', $context->getSalesChannelId());
+
+        if ($hideAnonymousAuthor) {
+            $ids = array_values(array_filter(
+                $ids,
+                static fn (string $id): bool => $id !== WerklOpenBlogware::ANONYMOUS_AUTHOR_ID
+            ));
+            $aggregation = new FilterAggregation(
+                'authors-filter',
+                $aggregation,
+                [new NotFilter(NotFilter::CONNECTION_AND, [new EqualsFilter('authorId', WerklOpenBlogware::ANONYMOUS_AUTHOR_ID)])]
+            );
+        }
 
         return new Filter(
             'authors',
             $ids !== [],
-            [
-                new EntityAggregation('authors', 'authorId', 'werkl_blog_author'),
-            ],
+            [$aggregation],
             new EqualsAnyFilter('authorId', $ids),
             $ids
         );
