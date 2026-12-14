@@ -20,7 +20,7 @@
 
     {% block werkl_element_blog_listing_wrapper %}
         {% block werkl_block_filter_panel %}
-            {% if config.showCategoryFilter.value or config.showAuthorFilter.value %}
+            {% if config.showCategoryFilter.value or config.showTagFilter.value or config.showAuthorFilter.value %}
                 <div id="filter-panel-wrapper"
                      class="filter-panel-wrapper"
                      data-off-canvas-filter-content="true">
