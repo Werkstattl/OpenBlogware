@@ -4,7 +4,7 @@
             {% sw_icon 'avatar' style { size: 'sm' } %}
             <span title="{{ 'werkl-blog.detail.meta.author'|trans|striptags }}"
                   data-bs-toggle="tooltip">
-                {{ author.displayName ?: author.firstName ~ ' ' ~ author.lastName }}
+                {{ author.displayName ?: author.fullName }}
             </span>
         </figcaption>
     </figure>

@@ -4,14 +4,10 @@
     <div class="form-check">
         {% set id = element.id %}
 
-        {#
-            Some entities (e.g. BlogAuthorEntity) provide a getFullName method
-            which should be used for display. Others, like TagEntity, only have
-            a name property. Fallback to the name attribute if getFullName does
-            not exist to avoid empty labels in the filter.
-        #}
-        {% if element.getFullName is defined %}
-            {% set name = element.getFullName() %}
+        {% if element.displayName is defined %}
+            {% set name = element.displayName %}
+        {% elseif element.fullName is defined %}
+            {% set name = element.fullName %}
         {% else %}
             {% set name = element.name %}
         {% endif %}
