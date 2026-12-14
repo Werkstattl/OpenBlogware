@@ -74,6 +74,13 @@
             <helpText lang="de-DE">Aktiviere diese Option, um den Autor in der Meta-Sektion unter dem Titel anzuzeigen, anstatt des Avatar-Autors am Ende der Artikelbox.</helpText>
             <defaultValue>false</defaultValue>
         </input-field>
+
+        <input-field type="bool">
+            <name>displayReadMoreButton</name>
+            <label>Display "Read More" button</label>
+            <label lang="de-DE">"Weiterlesen" Button anzeigen</label>
+            <defaultValue>false</defaultValue>
+        </input-field>
     </card>
 
     <card>
