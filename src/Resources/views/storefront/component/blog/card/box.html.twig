@@ -1,5 +1,12 @@
 {% block werkl_blog_card %}
     {% set showTeaser = article.translated.teaser is not empty %}
+    {% set showAuthor = config('WerklOpenBlogware.config.showAuthor')
+        and article.blogAuthor
+        and (
+            not config('WerklOpenBlogware.config.hideAnonymousAuthor')
+            or not article.blogAuthor.id is same as(constant('Werkl\\OpenBlogware\\WerklOpenBlogware::ANONYMOUS_AUTHOR_ID'))
+        )
+    %}
     {% set categoryClasses = '' %}
 
     {% if article.blogCategories.elements|length > 0 %}
@@ -68,7 +75,7 @@
                             {% endblock %}
 
                             {% block werkl_blog_card_meta_author %}
-                                {% if config('WerklOpenBlogware.config.showAuthor') and config('WerklOpenBlogware.config.displayAuthorInMeta') and article.blogAuthor %}
+                                {% if showAuthor and config('WerklOpenBlogware.config.displayAuthorInMeta') %}
                                     {% sw_include '@Storefront/storefront/component/blog/_partials/_block_author.html.twig' with {
                                         author: article.blogAuthor
                                     } %}
@@ -114,7 +121,7 @@
         {% block werkl_blog_card_footer %}
         <div class="card-footer text-muted">
             {% block werkl_blog_card_footer_author %}
-                {% if config('WerklOpenBlogware.config.showAuthor') and not config('WerklOpenBlogware.config.displayAuthorInMeta') %}
+                {% if showAuthor and not config('WerklOpenBlogware.config.displayAuthorInMeta') %}
                     {% if article.blogAuthor.media.url %}
                         {% set attributes = {
                             class: 'blog-author-avatar',
