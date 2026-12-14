@@ -74,14 +74,6 @@
                             {% endblock %}
                         </div>
                     {% endblock %}
-
-                    {% block werkl_blog_detail_article_blocks_content %}
-                        {% if not element.data.cmsPage %}
-                            <div>
-                                {{ element.data.translated.content|raw }}
-                            </div>
-                        {% endif %}
-                    {% endblock %}
                 </div>
 
                 {% block werkl_blog_detail_article_blocks_cms %}
