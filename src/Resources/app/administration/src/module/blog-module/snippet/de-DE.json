@@ -72,7 +72,7 @@
                 "label": "Artikel aktiv"
             },
             "detailTeaser": {
-                "label": "Zeige Teaser Image auf Detailseite"
+                "label": "Teaser Image auf Detailseite anzeigen"
             },
             "editor": {
                 "headerPlaceholder": "Überschrift",
@@ -112,18 +112,7 @@
             "blog": {
                 "label": "Blog Listing",
                 "config": {
-                    "paginationCount": "Pagination count",
-                    "showFilter": {
-                        "label": "Zeige Filter",
-                        "options": {
-                            "all": "Alle",
-                            "select": "Filter auswählen",
-                            "filter": {
-                                "category": "Zeige Kategorie-Filter",
-                                "author": "Zeige Autor-Filter"
-                            }
-                        }
-                    },
+                    "paginationCount": "Anzahl der Blogeinträge pro Seite",
                     "showCategories": {
                         "label": "Kategorien anzeigen",
                         "options": {
@@ -136,7 +125,7 @@
                         "placeholder": "Kategorien auswählen"
                     },
                     "showTags": {
-                        "label": "Tags",
+                        "label": "Tags anzeigen",
                         "options": {
                             "all": "Alle",
                             "select": "Tags auswählen"
@@ -145,6 +134,13 @@
                     "blogTags": {
                         "label": "Tags",
                         "placeholder": "Tags auswählen"
+                    },
+                    "showFilter": {
+                        "label": "Filter-Einstellungen",
+                        "filter": {
+                            "category": "Kategorie-Filter anzeigen",
+                            "author": "Autor-Filter anzeigen"
+                        }
                     }
                 },
                 "component": {
@@ -162,12 +158,12 @@
             "blogDetail": {
                 "label": "Blog Detail",
                 "config": {
+                    "fullWidth": "Volle Breite",
                     "showMeta": {
-                        "label": "Detail Ansicht Meta Informationen",
-                        "showAuthor": "Zeige Autor",
-                        "showCategories": "Zeige Kategorien",
-                        "showTags": "Zeige Tags",
-                        "fullWidth": "Volle Breite"
+                        "label": "Meta-Informationen",
+                        "showAuthor": "Autor anzeigen",
+                        "showCategories": "Kategorien anzeigen",
+                        "showTags": "Tags anzeigen"
                     }
                 },
                 "component": {
@@ -178,8 +174,8 @@
             "blogNewestListing": {
                 "label": "Neueste Blogeinträge",
                 "config": {
-                    "itemCount": "Anzahl der Artikel",
-                    "offsetCount": "Überspringe Artikel",
+                    "itemCount": "Anzahl der Blogeinträge",
+                    "offsetCount": "Anzahl der zu überspringenden Blogeinträge",
                     "showCategories": {
                         "label": "Kategorien anzeigen",
                         "options": {
