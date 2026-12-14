@@ -92,11 +92,15 @@ class Lifecycle
                                             'source' => 'static',
                                             'value' => [],
                                         ],
-                                        'showAuthorFilter' => [
+                                        'showCategoryFilter' => [
                                             'source' => 'static',
                                             'value' => true,
                                         ],
-                                        'showCategoryFilter' => [
+                                        'showTagFilter' => [
+                                            'source' => 'static',
+                                            'value' => true,
+                                        ],
+                                        'showAuthorFilter' => [
                                             'source' => 'static',
                                             'value' => true,
                                         ],

@@ -59,17 +59,24 @@
         :large="false"
         class="werkl-cms-el-config-blog-filter"
     >
-        {% block block_werkl_cms_element_blog_config_filter_show_author %}
-        <mt-switch
-            v-model="element.config.showAuthorFilter.value"
-            :label="$tc('werkl-blog.elements.blog.config.showFilter.filter.author')"
-        />
-        {% endblock %}
-
         {% block block_werkl_cms_element_blog_config_filter_show_category %}
         <mt-switch
             v-model="element.config.showCategoryFilter.value"
             :label="$tc('werkl-blog.elements.blog.config.showFilter.filter.category')"
+        />
+        {% endblock %}
+
+        {% block block_werkl_cms_element_blog_config_filter_show_tag %}
+        <mt-switch
+            v-model="element.config.showTagFilter.value"
+            :label="$tc('werkl-blog.elements.blog.config.showFilter.filter.tag')"
+        />
+        {% endblock %}
+
+        {% block block_werkl_cms_element_blog_config_filter_show_author %}
+        <mt-switch
+            v-model="element.config.showAuthorFilter.value"
+            :label="$tc('werkl-blog.elements.blog.config.showFilter.filter.author')"
         />
         {% endblock %}
     </sw-card>

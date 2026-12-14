@@ -37,11 +37,15 @@ Shopware.Service('cmsService').registerCmsElement({
                 name: 'tag',
             },
         },
-        showAuthorFilter: {
+        showCategoryFilter: {
             source: 'static',
             value: true,
         },
-        showCategoryFilter: {
+        showTagFilter: {
+            source: 'static',
+            value: true,
+        },
+        showAuthorFilter: {
             source: 'static',
             value: true,
         },

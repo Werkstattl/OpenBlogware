@@ -142,6 +142,7 @@
                         "label": "Filter-Einstellungen",
                         "filter": {
                             "category": "Kategorie-Filter anzeigen",
+                            "tag": "Tag-Filter anzeigen",
                             "author": "Autor-Filter anzeigen"
                         }
                     }

@@ -5,6 +5,7 @@
         {% block component_filter_panel_item_category %}
             {% if config.showCategoryFilter.value %}
                 {% set blogCategories = listing.aggregations.get('blogCategories') %}
+
                 {% if not blogCategories.entities is empty %}
                     {% set blogCategoriesSorted = blogCategories.entities|sort((a, b) => a.translated.name|lower > b.translated.name|lower) %}
 
@@ -18,9 +19,27 @@
             {% endif %}
         {% endblock %}
 
+        {% block component_filter_panel_item_tags %}
+            {% if config.showTagFilter.value %}
+                {% set tags = listing.aggregations.get('tags') %}
+
+                {% if not tags.entities is empty %}
+                    {% set tagsSorted = tags.entities|sort((a, b) => a.name|lower > b.name|lower) %}
+
+                    {% sw_include '@Storefront/storefront/component/listing/filter/blog-filter-multi-select.html.twig' with {
+                        elements: tagsSorted,
+                        sidebar: sidebar,
+                        name: 'tags',
+                        displayName: 'werkl-blog.listing.filterBlogTagsDisplayName'|trans|sw_sanitize
+                    } %}
+                {% endif %}
+            {% endif %}
+        {% endblock %}
+
         {% block component_filter_panel_item_author %}
             {% if config.showAuthorFilter.value %}
                 {% set authors = listing.aggregations.get('authors') %}
+
                 {% if not authors.entities is empty %}
                     {% set authorsSorted = authors.entities|sort((a, b) => a.name|lower > b.name|lower) %}
 
@@ -31,20 +50,6 @@
                         displayName: 'werkl-blog.listing.filterBlogAuthorDisplayName'|trans|sw_sanitize
                     } %}
                 {% endif %}
-            {% endif %}
-        {% endblock %}
-
-        {% block component_filter_panel_item_tags %}
-            {% set tags = listing.aggregations.get('tags') %}
-            {% if tags and not tags.entities is empty %}
-                {% set tagsSorted = tags.entities|sort((a, b) => a.name|lower > b.name|lower) %}
-
-                {% sw_include '@Storefront/storefront/component/listing/filter/blog-filter-multi-select.html.twig' with {
-                    elements: tagsSorted,
-                    sidebar: sidebar,
-                    name: 'tags',
-                    displayName: 'werkl-blog.listing.filterBlogTagsDisplayName'|trans|sw_sanitize
-                } %}
             {% endif %}
         {% endblock %}
     </div>
