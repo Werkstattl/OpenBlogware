@@ -112,18 +112,7 @@
             "blog": {
                 "label": "Blog listing",
                 "config": {
-                    "paginationCount": "Pagination count",
-                    "showFilter": {
-                        "label": "Listing filter",
-                        "options": {
-                            "all": "All",
-                            "select": "Select filter",
-                            "filter": {
-                                "category": "Show category filter",
-                                "author": "Show author filter"
-                            }
-                        }
-                    },
+                    "paginationCount": "Number of blog entries per page",
                     "showCategories": {
                         "label": "Show categories",
                         "options": {
@@ -136,7 +125,7 @@
                         "placeholder": "Select categories"
                     },
                     "showTags": {
-                        "label": "Tags",
+                        "label": "Show tags",
                         "options": {
                             "all": "All",
                             "select": "Select tags"
@@ -145,6 +134,13 @@
                     "blogTags": {
                         "label": "Tags",
                         "placeholder": "Select tags"
+                    },
+                    "showFilter": {
+                        "label": "Filter settings",
+                        "filter": {
+                            "category": "Show category filter",
+                            "author": "Show author filter"
+                        }
                     }
                 },
                 "component": {
@@ -162,12 +158,12 @@
             "blogDetail": {
                 "label": "Blog detail",
                 "config": {
+                    "fullWidth": "Full width",
                     "showMeta": {
-                        "label": "Detail view meta information",
+                        "label": "Meta information",
                         "showAuthor": "Show author",
                         "showCategories": "Show categories",
-                        "showTags": "Show tags",
-                        "fullWidth": "Full width"
+                        "showTags": "Show tags"
                     }
                 },
                 "component": {
@@ -178,8 +174,8 @@
             "blogNewestListing": {
                 "label": "Newest blog entries",
                 "config": {
-                    "itemCount": "Item count",
-                    "offsetCount": "Offset count",
+                    "itemCount": "Number of blog entries",
+                    "offsetCount": "Number of blog entries to skip",
                     "showCategories": {
                         "label": "Show categories",
                         "options": {

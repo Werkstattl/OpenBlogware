@@ -1,5 +1,12 @@
 {% block werkl_cms_element_blog_detail_config %}
 <div class="werkl-cms-el-config-blog-detail">
+    {% block werkl_cms_element_blog_detail_config_full_width %}
+    <mt-switch
+        v-model="element.config.fullWidth.value"
+        :label="$tc('werkl-blog.elements.blogDetail.config.fullWidth')"
+    />
+    {% endblock %}
+
     {% block werkl_cms_element_blog_detail_config_meta %}
     <sw-card
         :title="$tc('werkl-blog.elements.blogDetail.config.showMeta.label')"
@@ -26,13 +33,6 @@
         <mt-switch
             v-model="element.config.showTags.value"
             :label="$tc('werkl-blog.elements.blogDetail.config.showMeta.showTags')"
-        />
-        {% endblock %}
-
-        {% block werkl_cms_element_blog_detail_config_meta_full_width %}
-        <mt-switch
-            v-model="element.config.fullWidth.value"
-            :label="$tc('werkl-blog.elements.blogDetail.config.showMeta.fullWidth')"
         />
         {% endblock %}
     </sw-card>

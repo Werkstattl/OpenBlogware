@@ -61,14 +61,14 @@
         {% block block_werkl_cms_element_blog_config_filter_show_author %}
         <mt-switch
             v-model="element.config.showAuthorFilter.value"
-            :label="$tc('werkl-blog.elements.blog.config.showFilter.options.filter.author')"
+            :label="$tc('werkl-blog.elements.blog.config.showFilter.filter.author')"
         />
         {% endblock %}
 
         {% block block_werkl_cms_element_blog_config_filter_show_category %}
         <mt-switch
             v-model="element.config.showCategoryFilter.value"
-            :label="$tc('werkl-blog.elements.blog.config.showFilter.options.filter.category')"
+            :label="$tc('werkl-blog.elements.blog.config.showFilter.filter.category')"
         />
         {% endblock %}
     </sw-card>
