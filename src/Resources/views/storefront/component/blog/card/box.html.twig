@@ -1,10 +1,11 @@
 {% block werkl_blog_card %}
     {% set categoryClasses = '' %}
+
     {% if article.blogCategories.elements|length > 0 %}
         {% set categoryClasses = article.blogCategories.elements|map(c => 'blog-category-' ~ c.id)|join(' ') %}
     {% endif %}
 
-    <article class="card blog-card {{categoryClasses}}">
+    <article class="card blog-card {{ categoryClasses }}">
         {% block werkl_blog_card_teaser_image %}
             {% if article.media.url %}
                 {% set attributes = {
@@ -36,9 +37,11 @@
             <div class="card-body">
                 <div class="d-flex flex-column">
                     {% block werkl_blog_card_title_date %}
-                        <p class="mt-2 mb-1 d-flex align-items-center blog-date">
-                            <small>{{ article.publishedAt|format_date('short', locale=app.request.locale) }}</small>
-                        </p>
+                        {% if not config('WerklOpenBlogware.config.displayPublishDateInMeta') %}
+                            <p class="mt-2 mb-1 d-flex align-items-center blog-date">
+                                <small>{{ article.publishedAt|format_date('short', locale=app.request.locale) }}</small>
+                            </p>
+                        {% endif %}
                     {% endblock %}
 
                     {% block werkl_blog_card_title %}
@@ -52,10 +55,45 @@
                             {% endblock %}
                         </h2>
                     {% endblock %}
+
+                    {% block werkl_blog_card_meta %}
+                        <div class="blog-article-meta mb-3">
+                            {% block werkl_blog_card_meta_publish_date %}
+                                {% if config('WerklOpenBlogware.config.displayPublishDateInMeta') %}
+                                    {% sw_include '@Storefront/storefront/component/blog/_partials/_block_publish_date.html.twig' with {
+                                        publishedAt: article.publishedAt
+                                    } %}
+                                {% endif %}
+                            {% endblock %}
+
+                            {% block werkl_blog_card_meta_author %}
+                                {% if config('WerklOpenBlogware.config.showAuthor') and config('WerklOpenBlogware.config.displayAuthorInMeta') and article.blogAuthor %}
+                                    {% sw_include '@Storefront/storefront/component/blog/_partials/_block_author.html.twig' with {
+                                        author: article.blogAuthor
+                                    } %}
+                                {% endif %}
+                            {% endblock %}
+
+                            {% block werkl_blog_card_meta_categories %}
+                                {% if config('WerklOpenBlogware.config.showCategories') and article.blogCategories and article.blogCategories|length > 0 %}
+                                    {% sw_include '@Storefront/storefront/component/blog/_partials/_block_category.html.twig' with {
+                                        categories: article.blogCategories
+                                    } %}
+                                {% endif %}
+                            {% endblock %}
+
+                            {% block werkl_blog_card_meta_tags %}
+                                {% if config('WerklOpenBlogware.config.showTags') and article.tags and article.tags|length > 0 %}
+                                    {% sw_include '@Storefront/storefront/component/blog/_partials/_block_tag.html.twig' with {
+                                        tags: article.tags
+                                    } %}
+                                {% endif %}
+                            {% endblock %}
+                        </div>
+                    {% endblock %}
                 </div>
 
                 {% block werkl_blog_card_teaser %}
-                    {# Display teaser only if it is filled #}
                     {% if article.translated.teaser is not empty %}
                         <p class="card-text font-size-small mb-0">{{ article.translated.teaser }}</p>
                     {% endif %}
@@ -66,7 +104,7 @@
         {% block werkl_blog_card_footer %}
         <div class="card-footer text-muted">
             {% block werkl_blog_card_footer_author %}
-                {% if config('WerklOpenBlogware').config.showAuthor %}
+                {% if config('WerklOpenBlogware.config.showAuthor') and not config('WerklOpenBlogware.config.displayAuthorInMeta') %}
                     {% if article.blogAuthor.media.url %}
                         {% set attributes = {
                             class: 'blog-author-avatar',
@@ -87,6 +125,7 @@
                             } %}
                         </div>
                     {% endif %}
+
                     <p class="blog-author-display-name">{{ article.blogAuthor.displayName }}<br>
                         <small class="text-muted">{{ 'werkl-blog.box.author.countEntries'|trans({'%count%': article.blogAuthor.blogEntries|length})|sw_sanitize }}</small>
                     </p>

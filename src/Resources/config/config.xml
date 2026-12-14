@@ -4,6 +4,7 @@
     <card>
         <title>CMS page blog detail assignment</title>
         <title lang="de-DE">CMS Seite Detail Ansicht zuweisen</title>
+
         <component name="sw-entity-single-select">
             <name>cmsBlogDetailPage</name>
             <entity>cms_page</entity>
@@ -39,9 +40,40 @@
             <name>showAuthor</name>
             <label>Show author</label>
             <label lang="de-DE">Autor anzeigen</label>
-            <defaultValue>1</defaultValue>
+            <defaultValue>true</defaultValue>
         </input-field>
 
+        <input-field type="bool">
+            <name>showCategories</name>
+            <label>Show categories</label>
+            <label lang="de-DE">Kategorien anzeigen</label>
+            <defaultValue>false</defaultValue>
+        </input-field>
+
+        <input-field type="bool">
+            <name>showTags</name>
+            <label>Show tags</label>
+            <label lang="de-DE">Tags anzeigen</label>
+            <defaultValue>false</defaultValue>
+        </input-field>
+
+        <input-field type="bool">
+            <name>displayPublishDateInMeta</name>
+            <label>Display publish date in meta section below the title</label>
+            <label lang="de-DE">Veröffentlichungsdatum in der Meta-Sektion unter dem Titel anzeigen</label>
+            <helpText>Enable this option to display the publish date in the meta section below the title instead of above it.</helpText>
+            <helpText lang="de-DE">Aktiviere diese Option, um das Veröffentlichungsdatum in der Meta-Sektion unter dem Titel anzuzeigen, anstatt darüber.</helpText>
+            <defaultValue>false</defaultValue>
+        </input-field>
+
+        <input-field type="bool">
+            <name>displayAuthorInMeta</name>
+            <label>Display author in meta section below the title</label>
+            <label lang="de-DE">Autor in der Meta-Sektion unter dem Titel anzeigen</label>
+            <helpText>Enable this option to display the author in the meta section below the title instead of the avatar author at the bottom of the article box.</helpText>
+            <helpText lang="de-DE">Aktiviere diese Option, um den Autor in der Meta-Sektion unter dem Titel anzuzeigen, anstatt des Avatar-Autors am Ende der Artikelbox.</helpText>
+            <defaultValue>false</defaultValue>
+        </input-field>
     </card>
 
     <card>
@@ -52,8 +84,7 @@
             <name>enableSearchBox</name>
             <label>Show Search Box</label>
             <label lang="de-DE">Anzeigen Suche Box</label>
-            <defaultValue>1</defaultValue>
+            <defaultValue>true</defaultValue>
         </input-field>
-
     </card>
 </config>
