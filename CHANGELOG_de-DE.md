@@ -1,3 +1,6 @@
+# 5.5.1
+- Sicherheitsupdate: Die Store API gibt nur noch aktive, bereits veröffentlichte Blogeinträge zurück, die im aktuellen Verkaufskanal sichtbar sind [#128](https://github.com/Werkstattl/OpenBlogware/pull/128)
+
 # 5.5.0
 - Die Möglichkeit, die Paginierung im `blog-listing` CMS-Element zu deaktivieren, wurde hinzugefügt [#119](https://github.com/Werkstattl/OpenBlogware/pull/119)
 - Die Möglichkeit, den Tag-Filter im `blog-listing` CMS-Element ein- oder auszuschalten, wurde hinzugefügt [#120](https://github.com/Werkstattl/OpenBlogware/pull/120)
