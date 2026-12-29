@@ -13,6 +13,7 @@ use Shopware\Core\System\SalesChannel\SalesChannelContext;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\Routing\Attribute\Route;
 use Werkl\OpenBlogware\Content\Blog\BlogEntryCollection;
+use Werkl\OpenBlogware\Content\Blog\SalesChannel\BlogEntryActiveFilter;
 
 #[Route(defaults: ['_routeScope' => ['store-api']])]
 class BlogController extends AbstractBlogController
@@ -68,6 +69,7 @@ class BlogController extends AbstractBlogController
     public function load(Request $request, Criteria $criteria, SalesChannelContext $context): BlogControllerResponse
     {
         $criteria = $this->buildCriteria($request, $criteria);
+        $criteria->addFilter(new BlogEntryActiveFilter($context->getSalesChannelId()));
 
         $blogEntries = $this->blogRepository->search($criteria, $context->getContext())->getEntities();
 
