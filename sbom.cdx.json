@@ -1,0 +1,1924 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:fa239287-cac5-43c5-94b7-8bf75bb4aa5c",
+  "version": 1,
+  "dependencies": [
+    {
+      "ref": "app:werkstattl/openblogware@5.5.1",
+      "dependsOn": [
+        "pkg:composer/shopware/administration",
+        "pkg:composer/shopware/core",
+        "pkg:composer/shopware/storefront",
+        "pkg:npm/slugify@1.6.6",
+        "pkg:npm/vite@6.3.5"
+      ]
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/aix-ppc64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/android-arm@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/android-arm64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/android-x64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/darwin-arm64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/darwin-x64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/freebsd-arm64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/freebsd-x64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/linux-arm@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/linux-arm64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/linux-ia32@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/linux-loong64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/linux-mips64el@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/linux-ppc64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/linux-riscv64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/linux-s390x@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/linux-x64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/netbsd-arm64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/netbsd-x64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/openbsd-arm64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/openbsd-x64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/openharmony-arm64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/sunos-x64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/win32-arm64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/win32-ia32@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40esbuild/win32-x64@0.25.8"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-android-arm-eabi@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-android-arm64@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-darwin-arm64@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-darwin-x64@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-freebsd-arm64@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-freebsd-x64@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-linux-arm-gnueabihf@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-linux-arm-musleabihf@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-linux-arm64-gnu@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-linux-arm64-musl@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-linux-loongarch64-gnu@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-linux-ppc64-gnu@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-linux-riscv64-gnu@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-linux-riscv64-musl@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-linux-s390x-gnu@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-linux-x64-gnu@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-linux-x64-musl@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-win32-arm64-msvc@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-win32-ia32-msvc@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40rollup/rollup-win32-x64-msvc@4.46.2"
+    },
+    {
+      "ref": "pkg:npm/%40types/estree@1.0.8"
+    },
+    {
+      "ref": "pkg:npm/esbuild@0.25.8",
+      "dependsOn": [
+        "pkg:npm/%40esbuild/aix-ppc64@0.25.8",
+        "pkg:npm/%40esbuild/android-arm64@0.25.8",
+        "pkg:npm/%40esbuild/android-arm@0.25.8",
+        "pkg:npm/%40esbuild/android-x64@0.25.8",
+        "pkg:npm/%40esbuild/darwin-arm64@0.25.8",
+        "pkg:npm/%40esbuild/darwin-x64@0.25.8",
+        "pkg:npm/%40esbuild/freebsd-arm64@0.25.8",
+        "pkg:npm/%40esbuild/freebsd-x64@0.25.8",
+        "pkg:npm/%40esbuild/linux-arm64@0.25.8",
+        "pkg:npm/%40esbuild/linux-arm@0.25.8",
+        "pkg:npm/%40esbuild/linux-ia32@0.25.8",
+        "pkg:npm/%40esbuild/linux-loong64@0.25.8",
+        "pkg:npm/%40esbuild/linux-mips64el@0.25.8",
+        "pkg:npm/%40esbuild/linux-ppc64@0.25.8",
+        "pkg:npm/%40esbuild/linux-riscv64@0.25.8",
+        "pkg:npm/%40esbuild/linux-s390x@0.25.8",
+        "pkg:npm/%40esbuild/linux-x64@0.25.8",
+        "pkg:npm/%40esbuild/netbsd-arm64@0.25.8",
+        "pkg:npm/%40esbuild/netbsd-x64@0.25.8",
+        "pkg:npm/%40esbuild/openbsd-arm64@0.25.8",
+        "pkg:npm/%40esbuild/openbsd-x64@0.25.8",
+        "pkg:npm/%40esbuild/openharmony-arm64@0.25.8",
+        "pkg:npm/%40esbuild/sunos-x64@0.25.8",
+        "pkg:npm/%40esbuild/win32-arm64@0.25.8",
+        "pkg:npm/%40esbuild/win32-ia32@0.25.8",
+        "pkg:npm/%40esbuild/win32-x64@0.25.8"
+      ]
+    },
+    {
+      "ref": "pkg:npm/fdir@6.4.6",
+      "dependsOn": [
+        "pkg:npm/picomatch@4.0.3"
+      ]
+    },
+    {
+      "ref": "pkg:npm/fsevents@2.3.3"
+    },
+    {
+      "ref": "pkg:npm/nanoid@3.3.11"
+    },
+    {
+      "ref": "pkg:npm/picocolors@1.1.1"
+    },
+    {
+      "ref": "pkg:npm/picomatch@4.0.3"
+    },
+    {
+      "ref": "pkg:npm/postcss@8.5.6",
+      "dependsOn": [
+        "pkg:npm/nanoid@3.3.11",
+        "pkg:npm/picocolors@1.1.1",
+        "pkg:npm/source-map-js@1.2.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/rollup@4.46.2",
+      "dependsOn": [
+        "pkg:npm/%40rollup/rollup-android-arm-eabi@4.46.2",
+        "pkg:npm/%40rollup/rollup-android-arm64@4.46.2",
+        "pkg:npm/%40rollup/rollup-darwin-arm64@4.46.2",
+        "pkg:npm/%40rollup/rollup-darwin-x64@4.46.2",
+        "pkg:npm/%40rollup/rollup-freebsd-arm64@4.46.2",
+        "pkg:npm/%40rollup/rollup-freebsd-x64@4.46.2",
+        "pkg:npm/%40rollup/rollup-linux-arm-gnueabihf@4.46.2",
+        "pkg:npm/%40rollup/rollup-linux-arm-musleabihf@4.46.2",
+        "pkg:npm/%40rollup/rollup-linux-arm64-gnu@4.46.2",
+        "pkg:npm/%40rollup/rollup-linux-arm64-musl@4.46.2",
+        "pkg:npm/%40rollup/rollup-linux-loongarch64-gnu@4.46.2",
+        "pkg:npm/%40rollup/rollup-linux-ppc64-gnu@4.46.2",
+        "pkg:npm/%40rollup/rollup-linux-riscv64-gnu@4.46.2",
+        "pkg:npm/%40rollup/rollup-linux-riscv64-musl@4.46.2",
+        "pkg:npm/%40rollup/rollup-linux-s390x-gnu@4.46.2",
+        "pkg:npm/%40rollup/rollup-linux-x64-gnu@4.46.2",
+        "pkg:npm/%40rollup/rollup-linux-x64-musl@4.46.2",
+        "pkg:npm/%40rollup/rollup-win32-arm64-msvc@4.46.2",
+        "pkg:npm/%40rollup/rollup-win32-ia32-msvc@4.46.2",
+        "pkg:npm/%40rollup/rollup-win32-x64-msvc@4.46.2",
+        "pkg:npm/%40types/estree@1.0.8",
+        "pkg:npm/fsevents@2.3.3"
+      ]
+    },
+    {
+      "ref": "pkg:npm/slugify@1.6.6"
+    },
+    {
+      "ref": "pkg:npm/source-map-js@1.2.1"
+    },
+    {
+      "ref": "pkg:npm/tinyglobby@0.2.14",
+      "dependsOn": [
+        "pkg:npm/fdir@6.4.6",
+        "pkg:npm/picomatch@4.0.3"
+      ]
+    },
+    {
+      "ref": "pkg:npm/vite@6.3.5",
+      "dependsOn": [
+        "pkg:npm/esbuild@0.25.8",
+        "pkg:npm/fdir@6.4.6",
+        "pkg:npm/fsevents@2.3.3",
+        "pkg:npm/picomatch@4.0.3",
+        "pkg:npm/postcss@8.5.6",
+        "pkg:npm/rollup@4.46.2",
+        "pkg:npm/tinyglobby@0.2.14"
+      ]
+    }
+  ],
+  "metadata": {
+    "timestamp": "2026-12-29T15:23:25Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "group": "shopware",
+          "name": "shopware-cli",
+          "version": "0.23.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "app:werkstattl/openblogware@5.5.1",
+      "group": "werkstattl",
+      "name": "openblogware",
+      "version": "5.5.1",
+      "description": "OpenBlogware: A Blog Module for Shopware 6.",
+      "purl": "pkg:composer/werkstattl/openblogware@5.5.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    "manufacturer": {
+      "name": "Werkstattl",
+      "url": [
+        "https://werkstattl.com"
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:composer/shopware/administration",
+      "group": "shopware",
+      "name": "administration",
+      "purl": "pkg:composer/shopware/administration",
+      "versionRange": "vers:composer/>=6.7.0|<6.8.0",
+      "isExternal": true,
+      "properties": [
+        {
+          "name": "shopware-cli:composer:constraint",
+          "value": "~6.7.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:composer/shopware/core",
+      "group": "shopware",
+      "name": "core",
+      "purl": "pkg:composer/shopware/core",
+      "versionRange": "vers:composer/>=6.7.0|<6.8.0",
+      "isExternal": true,
+      "properties": [
+        {
+          "name": "shopware-cli:composer:constraint",
+          "value": "~6.7.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:composer/shopware/storefront",
+      "group": "shopware",
+      "name": "storefront",
+      "purl": "pkg:composer/shopware/storefront",
+      "versionRange": "vers:composer/>=6.7.0|<6.8.0",
+      "isExternal": true,
+      "properties": [
+        {
+          "name": "shopware-cli:composer:constraint",
+          "value": "~6.7.0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/aix-ppc64@0.25.8",
+      "group": "@esbuild",
+      "name": "aix-ppc64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/aix-ppc64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "bab02fad479d22a122151dc56122d359080bbb9b5bfa6d2a670d0d0446ac51ea3ac2ea9ab643036914fed6e0018865c4bb9bea80f77b146135061b00232f5054"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/aix-ppc64/-/aix-ppc64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/android-arm@0.25.8",
+      "group": "@esbuild",
+      "name": "android-arm",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/android-arm@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "44e36c02f182cf9a16c9e3d59cb75963f1c7c00fbe9f1616217d5ab489e5696e92124c2ae9790fdfe71bf36e4451c46ce55b2cfe51a1ff663101be71a9cd3b53"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/android-arm/-/android-arm-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/android-arm64@0.25.8",
+      "group": "@esbuild",
+      "name": "android-arm64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/android-arm64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "383de9ecb6335a92e1644c804dc4d227aeea0790fedb4bdbb6beaf1e51d64906212adcd462b113b964e19b316966d16c048c51be13b4efe520540f66d22fced7"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/android-arm64/-/android-arm64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/android-x64@0.25.8",
+      "group": "@esbuild",
+      "name": "android-x64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/android-x64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c890153e494ce7ee3ef5d4de2b01ce680f8b4249ab2855fde8133403fdb342b6d2e843429b1738395a01b3974f90209a936ae8003fa328276798ea8ab333e48c"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/android-x64/-/android-x64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/darwin-arm64@0.25.8",
+      "group": "@esbuild",
+      "name": "darwin-arm64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/darwin-arm64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "270d26c6021a617e91f0e0eb7642cb3f006a1d3b581c94a6cf377e41ecad4ae833434560e1ce6b0e4cb9560928a306d941a8426ecbf5ad3d4a5bbd8c3c891ebf"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/darwin-x64@0.25.8",
+      "group": "@esbuild",
+      "name": "darwin-x64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/darwin-x64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "561da02f1c479eea10f868cf36f0d20d1a680425336383eed2406a3010e52b87ee59b2a01ad98321e102d3cd718b6e8f3e39fed6d72df8187c163c8b970d5996"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/darwin-x64/-/darwin-x64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/freebsd-arm64@0.25.8",
+      "group": "@esbuild",
+      "name": "freebsd-arm64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/freebsd-arm64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "60f27b84343d0e735ee6fc4e9ba8da89ef50b13c1c29e74fbe2cd3565a961bd1814aaf81bb25840dace519a0d30b934653840977aeba574caa0812f6a1628f7c"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/freebsd-arm64/-/freebsd-arm64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/freebsd-x64@0.25.8",
+      "group": "@esbuild",
+      "name": "freebsd-x64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/freebsd-x64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3266845f1411757345b1137f29c22298b9d226b936af91fcbfe59569f456cf9c5d4959962e82136505dc81e848d9913a822a04e878ab0044e833f46f1417ae87"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/freebsd-x64/-/freebsd-x64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-arm@0.25.8",
+      "group": "@esbuild",
+      "name": "linux-arm",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/linux-arm@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "16ecc43fd062c73668865d642dfefa28454eb31b48045c0268bba956e9387855673997d4f96b27fb1e51c9a9bb9c82d5da992ad93a9033d1193ec381b8c0be92"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/linux-arm/-/linux-arm-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-arm64@0.25.8",
+      "group": "@esbuild",
+      "name": "linux-arm64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/linux-arm64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "588820d340115affee60b53b96cb832b4d1dfe11d27c44b907375601d0228358a857991a14daed2bc12a19c50126162aa2d95407250acf9428eaef2db7b883ff"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/linux-arm64/-/linux-arm64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-ia32@0.25.8",
+      "group": "@esbuild",
+      "name": "linux-ia32",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/linux-ia32@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0350fd633457d62fb500966e14550c3f513d7cc69863e1a74908a5f53970d39bad944f3a10a4d403b463c070e4122b662d8885b1177d1f02813c47ed35d05f8e"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/linux-ia32/-/linux-ia32-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-loong64@0.25.8",
+      "group": "@esbuild",
+      "name": "linux-loong64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/linux-loong64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "3bb93527f7701e463544c56f8251479751f3bad18414567790d8833123b252b07b59ca0719ff7a4a1fbae274d14f6ea5dc631b096d3512487f4e128ce6223b85"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/linux-loong64/-/linux-loong64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-mips64el@0.25.8",
+      "group": "@esbuild",
+      "name": "linux-mips64el",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/linux-mips64el@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "baff9da9f45aced7b70737cca7c3c041799d18742dda80bfcb6a2fc294ed7aaaccc769706a4b22159fdb7645c90b5f6db53bcd5c1b961f9df3cbf6938f51601b"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/linux-mips64el/-/linux-mips64el-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-ppc64@0.25.8",
+      "group": "@esbuild",
+      "name": "linux-ppc64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/linux-ppc64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1b21b429c322d4605abcfe49800924b2d306c8c86894c0f26c07fcc05e40ef40802e50ccda9fdfed8144ec7f76783787fd506d149039313e2744f0c683826ecd"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/linux-ppc64/-/linux-ppc64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-riscv64@0.25.8",
+      "group": "@esbuild",
+      "name": "linux-riscv64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/linux-riscv64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ac0a83605bf7cb332babb18871e9f75cfed35041bfe0b2bce8b50f308cfa453f00ea94480e7d2c0dcbe3b9d559062893719098f72d928185f69602b7005fb57a"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/linux-riscv64/-/linux-riscv64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-s390x@0.25.8",
+      "group": "@esbuild",
+      "name": "linux-s390x",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/linux-s390x@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5eeb6f87a56395b707a6c2086f063c19545bc28be2593d7db45860740ec395e9cb182fe66dcde506855bee3c63f59f9ec86aaf7274b2225b5852b90acd6a92be"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/linux-s390x/-/linux-s390x-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/linux-x64@0.25.8",
+      "group": "@esbuild",
+      "name": "linux-x64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/linux-x64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0121508606381255e1de70dc38c4e441eae8e1bd6582e6ec90d96121f26bb07e4e2995c3a5400a065352d0ac7cd63c0e069f8709e66a9a826e8a14efe7bfe3bd"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/linux-x64/-/linux-x64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/netbsd-arm64@0.25.8",
+      "group": "@esbuild",
+      "name": "netbsd-arm64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/netbsd-arm64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "77529faee21ea21a808ba480fa010d32e39b0db1239f6da894047b7a0aa79020fd0c6046d30b04011a2d90b8170eee9ce27720593649b4de6f720c7359133373"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/netbsd-arm64/-/netbsd-arm64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/netbsd-x64@0.25.8",
+      "group": "@esbuild",
+      "name": "netbsd-x64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/netbsd-x64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9d50c292bbf1dae6be5d03727ebba3206dfcf981b2bb2d91bbd90a54dca1e63032b3a9fe978e2d4ed4e8a878e29e8d8ccbc54063a2f0f47ed123bdd7162eba0a"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/netbsd-x64/-/netbsd-x64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/openbsd-arm64@0.25.8",
+      "group": "@esbuild",
+      "name": "openbsd-arm64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/openbsd-arm64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8fc1e0ac3b9224502e8e48af48c49f3d04806b91716ef938ae03404b98b72beafcb355f4a75b8e3b61e5db136c185a6939e1ce2c05606300d5966c61ab987e49"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/openbsd-arm64/-/openbsd-arm64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/openbsd-x64@0.25.8",
+      "group": "@esbuild",
+      "name": "openbsd-x64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/openbsd-x64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "d61f0c500c1ad1584d083a7a01fd074e82364c91409f5baa4fd025e83255cdd20101ddb59bf1b461f73beca0ccdee1774ff61a3a042adea4c91cf6d33889da21"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/openbsd-x64/-/openbsd-x64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/openharmony-arm64@0.25.8",
+      "group": "@esbuild",
+      "name": "openharmony-arm64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/openharmony-arm64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "af69d56b94882bdb5259dd2425df4709f7e70c729c8531a291bffff5cec75feafec07602a50ad283186563a2965759c5a359782856ec3251e4f8be9f7a42ec52"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/openharmony-arm64/-/openharmony-arm64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/sunos-x64@0.25.8",
+      "group": "@esbuild",
+      "name": "sunos-x64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/sunos-x64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "cd495a3f64b5d98850d94cd47dc0ae3031d0149c8a0019008ef3b96129dd32222432298f9b103e0584818a45a0b11a6fcb1b919e8c389d2e4d3e77fd7e9bf8d7"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/sunos-x64/-/sunos-x64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/win32-arm64@0.25.8",
+      "group": "@esbuild",
+      "name": "win32-arm64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/win32-arm64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "60418515611294fbdaf2118bfb3be3db3fd268afa91f44b038cd0d73f77ead59d6ec64931652c11b3664b9253d905206228f2af57dee729661bbc3c3379036b1"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/win32-arm64/-/win32-arm64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/win32-ia32@0.25.8",
+      "group": "@esbuild",
+      "name": "win32-ia32",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/win32-ia32@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8621a0182e8a6792d9cf9f0e2fffaa555a198ae6655189581cd0267333a6edbb36a04d57ae23c58b96471eb4bc002a55e448f24ab9e808a99c6d030dfa88e71e"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/win32-ia32/-/win32-ia32-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40esbuild/win32-x64@0.25.8",
+      "group": "@esbuild",
+      "name": "win32-x64",
+      "version": "0.25.8",
+      "purl": "pkg:npm/%40esbuild/win32-x64@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "727dd8afbf8e69a66ad5cfb6a5efbccb10bc135e3849178242337aff6ca7b9bcd88efcaa6634d77d026901c429b1d26adcccbb5c00c03626061e8142ebda4b43"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-android-arm-eabi@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-android-arm-eabi",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-android-arm-eabi@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "663dc797ab0ddf8c49b4cbfb027c1be46bb4d72ba3c84fdc2c10c1da09c74c01da592d59dfc2fb92e486fa8021d2089932a1b4eb47ff6014ad5ed307e85bcf30"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-android-arm-eabi/-/rollup-android-arm-eabi-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-android-arm64@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-android-arm64",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-android-arm64@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "9d3782598f3790deb8a10e4c1b3dc282d3f1f0d48e842e655adb234ecfbc24024d2dc3f741b2c2b430e050a41cfd1a3f7eba4cab848751a1cde80325b5c1282d"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-android-arm64/-/rollup-android-arm64-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-darwin-arm64@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-darwin-arm64",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-darwin-arm64@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1d5edb5b615bfc5e4a3dd33ff5b029ba7421ebc6150d4f2c3bc06f716f4e9e04153771c71e4c3df7016ea6e5097c647da582cb023700380ea23be7afb1b05a3d"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-darwin-arm64/-/rollup-darwin-arm64-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-darwin-x64@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-darwin-x64",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-darwin-x64@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "4928fc4e5615e67262c52b26ff2dd05df86ca5288b60fd75ce97f0a7a1bf6035dcb5fdd791d9e4e30a09205e5541ed287f63a3cd3b7c12cc6724309d1dddb130"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-darwin-x64/-/rollup-darwin-x64-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-freebsd-arm64@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-freebsd-arm64",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-freebsd-arm64@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "672aec1b84c84fdc673a52ec4928bdc3f5f6f6d09b2b5c9e804e3d4589b7b6edf01752ff07a2d532a9c45b20c1dba77d11cc7dceb9970a23e621a6d5b8b98d4a"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-freebsd-arm64/-/rollup-freebsd-arm64-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-freebsd-x64@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-freebsd-x64",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-freebsd-x64@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a428071683840b0542279185abcfa047c4812a730efb17b9504a9b7a6c41a4229841d75140c8289afd75d384672d283b9cdbe02b2d39b0bb18e75f8e551ca257"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-freebsd-x64/-/rollup-freebsd-x64-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-arm-gnueabihf@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-linux-arm-gnueabihf",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm-gnueabihf@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "12d3fc6aab99d31420d044c573151b53bd4c6651dac3d302870ad0cdab6213c53f6ef8b9baffe80a11315c2e265a18e2a8aedacc6241a94d2db791f5db74b354"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-linux-arm-gnueabihf/-/rollup-linux-arm-gnueabihf-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-arm-musleabihf@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-linux-arm-musleabihf",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm-musleabihf@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a8eec5ed4deed677f16113ccf07a85b4b77eada7afd8ad77eddb15d3cabf2d12912c473b46c8835a28549eb20d76c590c4f47d8ea67c0c8219d73249026e4f8d"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-linux-arm-musleabihf/-/rollup-linux-arm-musleabihf-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-arm64-gnu@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-linux-arm64-gnu",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm64-gnu@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ddd45aa8b7dc39762c7efc39c4caf1024f4b6f57f7f79824a0163348571cfec720445a6d4572fd0ce683a4c89e85ff423bc6434495b6cf8e5be9fa54e67c239e"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-linux-arm64-gnu/-/rollup-linux-arm64-gnu-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-arm64-musl@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-linux-arm64-musl",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm64-musl@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7e11c54eeb40ed233e22b47a9487e21ec9319a998f4c9517a5622c057a5e1303606736594a0feae22e8553827ca8e1b22744d1fb05c1c31fcbec7a3dcf4fae0e"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-linux-arm64-musl/-/rollup-linux-arm64-musl-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-loongarch64-gnu@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-linux-loongarch64-gnu",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-loongarch64-gnu@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8bbc1f1855eef31e3e151a8fca6ce30fe1f26aff25f7950867bef78fb27bcd161cdd7b31cb6c089f8c7e965a6e9dec577ba95a68eef68848de786c941668ca78"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-linux-loongarch64-gnu/-/rollup-linux-loongarch64-gnu-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-ppc64-gnu@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-linux-ppc64-gnu",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-ppc64-gnu@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "07f9747457075549ea70665629c581495d8f174d5852dd11be5bab722e4ffa77aa63fc8c29c84653cba5959bc8bf97bc6350bac0e9fe534de6ac3ca53f9abd63"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-linux-ppc64-gnu/-/rollup-linux-ppc64-gnu-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-riscv64-gnu@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-linux-riscv64-gnu",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-riscv64-gnu@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "df693810d6f9ca0b643303ccb9c01bf0cb55f289643d3d37a224f125b82425aee527b75932bd06085265cafcbe2bc8aaec5fe2b8eaf8d597541da3a2ab247789"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-linux-riscv64-gnu/-/rollup-linux-riscv64-gnu-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-riscv64-musl@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-linux-riscv64-musl",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-riscv64-musl@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b790769684e194511aba5a1a424660f60c55d390587884cbbcb9163a4457a203f8a875cb91649b48728cf52e87d6c7217ffd1818ffea34ab62212971bdf9a667"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-linux-riscv64-musl/-/rollup-linux-riscv64-musl-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-s390x-gnu@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-linux-s390x-gnu",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-s390x-gnu@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "60a8de9304c42a06c1ee7d7b8263834a6255508be3f025fbab9e38dbf08af342fc9ea3946ccb5ff1bd354241b78ceab2af5ae8b6b0275ba07faa21f07dcb9640"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-linux-s390x-gnu/-/rollup-linux-s390x-gnu-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-x64-gnu@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-linux-x64-gnu",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-x64-gnu@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "263e5af515287b9adaf8c13211190328bc135d5bbab3768008fe759e47e72bdc094eb6820bc20c7b7b2739f00b92b8d361dd86d55884d612028f47d9ec02c13c"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-linux-x64-musl@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-linux-x64-musl",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-linux-x64-musl@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "ee45faf4322b05e0fbc8da780396fcd62cecf01aa86640886b141a3a9ba6709d52fe49aa3458cf843bb52c77955efd127b17c742fe5ca87b312ce8c44eea83b8"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-linux-x64-musl/-/rollup-linux-x64-musl-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-win32-arm64-msvc@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-win32-arm64-msvc",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-win32-arm64-msvc@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c22256308a5e69a93f8ec6daab61cc87faf36711d55b5ad4e9ca3278d3693309398ac88f8d24f1d1ae182d29580f0047fd606f2f3f84b6c36a4127194cb272de"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-win32-arm64-msvc/-/rollup-win32-arm64-msvc-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-win32-ia32-msvc@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-win32-ia32-msvc",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-win32-ia32-msvc@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "80181a50311257332059985cca37ecf5014ad7a0fc2ba419a7001a54d2716032c759ac8eb5ae193231a6fefb00132de1be54b61a8b151650653fdfd66fce43a9"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-win32-ia32-msvc/-/rollup-win32-ia32-msvc-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40rollup/rollup-win32-x64-msvc@4.46.2",
+      "group": "@rollup",
+      "name": "rollup-win32-x64-msvc",
+      "version": "4.46.2",
+      "purl": "pkg:npm/%40rollup/rollup-win32-x64-msvc@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0af528da2c5e2101ad17a5afb81f3b5d6a8f424a05005a96f87528fd6cc7c2e1c3bc8c190ad8dd597a1809caf4ea2286c9d8aa4dc942e2353f4cd39b0bfc4a66"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/%40types/estree@1.0.8",
+      "group": "@types",
+      "name": "estree",
+      "version": "1.0.8",
+      "purl": "pkg:npm/%40types/estree@1.0.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7561f31dad96a845c8fced44f4e8eba1c313289976992ac4a258752289abbfa53e26e3706875ec5f1f5b2eee601bb05458520dd2c90840943f2f5ac87b1e17eb"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/estree/-/estree-1.0.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/esbuild@0.25.8",
+      "name": "esbuild",
+      "version": "0.25.8",
+      "purl": "pkg:npm/esbuild@0.25.8",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "bd50b45121c6b4c8bcf91e0acfcaede8984458bc6cbfd467bbf94661b3d1f2ee3b07e0c2064b2af496ab5b4cce3bb6ecdfb87238ad65dbfa2ab5b722bad2f9f9"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/esbuild/-/esbuild-0.25.8.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fdir@6.4.6",
+      "name": "fdir",
+      "version": "6.4.6",
+      "purl": "pkg:npm/fdir@6.4.6",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "862168aa9c9971f366d72738bbca1609ff40d9ce03dd08c2ae4b37ce6a15295c69411ce63cd6abd615097011b64501ef11518337e266f356617952c040c2bafb"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/fdir/-/fdir-6.4.6.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/fsevents@2.3.3",
+      "name": "fsevents",
+      "version": "2.3.3",
+      "purl": "pkg:npm/fsevents@2.3.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e71a037d7f9f2fb7da0139da82658fa5b16dc21fd1efb5a630caaa1c64bae42defbc1d181eb805f81d58999df8e35b4c8f99fade4d36d765cda09c339617df43"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/nanoid@3.3.11",
+      "name": "nanoid",
+      "version": "3.3.11",
+      "purl": "pkg:npm/nanoid@3.3.11",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "37c4a97cf527529d5b2be3cc616f2a496765f54fb0c0d588e102b13980f2f4902ba3758c5fba7639e55117dbfedf8ee99da90d7af3e688784d999d876c503beb"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/picocolors@1.1.1",
+      "name": "picocolors",
+      "version": "1.1.1",
+      "purl": "pkg:npm/picocolors@1.1.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c5c787dac9e1b5be4cf658aa0ec984c39ea57b7efa993664117fe311bfd1c4d1727a036e97b78db250973fd1438ff2dcbb45fc284c8c71e3f69eda5a1eb0c454"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/picomatch@4.0.3",
+      "name": "picomatch",
+      "version": "4.0.3",
+      "purl": "pkg:npm/picomatch@4.0.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e604e680463fb2a2ba8055cb22c40d1f5f6559be1e6cf0cb03849d2cfeddb169085c75a51baea83ee56f5d21853e9a58673f190d9ab475862b6c77c109551bd5"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/picomatch/-/picomatch-4.0.3.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/postcss@8.5.6",
+      "name": "postcss",
+      "version": "8.5.6",
+      "purl": "pkg:npm/postcss@8.5.6",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "dd86e2d6d02ec003fdb34af5510d89e27e58d06d396c99295083b4fdb23d321c260fbd12e5a4d66d7181c311eb7a54fe5ccd64e9d334a64f92c0d9294d137b3e"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/postcss/-/postcss-8.5.6.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/rollup@4.46.2",
+      "name": "rollup",
+      "version": "4.46.2",
+      "purl": "pkg:npm/rollup@4.46.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "58c98b148f81a21eb16e8a7e3801a8f5c4373a05fd30883bc4e4239fea530b03a493e14d0c07807a65e42771f30c9ad55e578b38555ad62a6e735026131d43c2"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/rollup/-/rollup-4.46.2.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/slugify@1.6.6",
+      "name": "slugify",
+      "version": "1.6.6",
+      "purl": "pkg:npm/slugify@1.6.6",
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "87ecfb1ca1d85e3eb0254f809d2ffe207f1487d7dd717d4bae1835fd531d7fd3f0a0141715c5e201db32dad48ad0fea02b024b5e9d36afdd1a8540aa1e4f6baf"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/slugify/-/slugify-1.6.6.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/source-map-js@1.2.1",
+      "name": "source-map-js",
+      "version": "1.2.1",
+      "purl": "pkg:npm/source-map-js@1.2.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "51758c2a12cec1529bef6f0852d40f5f17d853ebac7726ed52b2bff2e184f0240cbeb84ea70bf30c1c23d108522fb31073bbc8b084811bc550f3e203431a5f40"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/tinyglobby@0.2.14",
+      "name": "tinyglobby",
+      "version": "0.2.14",
+      "purl": "pkg:npm/tinyglobby@0.2.14",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b57e5eece3351e762bdbe6b60bfe15d21b4e71241ca124c7f4a8099d5bcd9b9ce6fdcc8458a27b8fb62eb6c1fd0b131db4e9242c5cb6007acc722f4833c20f65"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.14.tgz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/vite@6.3.5",
+      "name": "vite",
+      "version": "6.3.5",
+      "purl": "pkg:npm/vite@6.3.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7199fa343144ef0753a48360b3ef99278378f56daf469f0b08aae7dce6f591836d3a8db5bdf0e8695e46cc17cb538328bd2001f2e3519b88e0cd5419fa60733d"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/vite/-/vite-6.3.5.tgz"
+        }
+      ]
+    }
+  ]
+}
