@@ -1,3 +1,6 @@
+# 5.5.1
+- Security update: The Store API now returns only active, published blog entries visible in the current sales channel [#128](https://github.com/Werkstattl/OpenBlogware/pull/128)
+
 # 5.5.0
 - Added the possibility to disable pagination in the `blog-listing` CMS element [#119](https://github.com/Werkstattl/OpenBlogware/pull/119)
 - Added the possibility to toggle the tag filter in the `blog-listing` CMS element [#120](https://github.com/Werkstattl/OpenBlogware/pull/120)
