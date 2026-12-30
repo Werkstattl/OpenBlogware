@@ -14,7 +14,7 @@
         {% set blogTabContent = 'blog-tab-pane' %}
 
         <div class="search-suggest-container search-suggest-container-with-blog">
-            {% block layout_search_suggest_results %}
+            {% block werkl_search_suggest_tabs %}
                 {% if blogTotal %}
                     <div class="row">
                         <div class="col-md-3 col-12">
@@ -64,9 +64,9 @@
                                             id="search-suggest-listbox"
                                             aria-label="{{ 'header.searchDropdownTitle'|trans|striptags }}"
                                             role="listbox">
-                                            {{ block('layout_search_suggest_results', '@Storefront/storefront/layout/header/search-suggest.html.twig') }}
+                                            {{ block('layout_search_suggest_results') }}
 
-                                            {{ block('layout_search_suggest_result_total', '@Storefront/storefront/layout/header/search-suggest.html.twig') }}
+                                            {{ block('layout_search_suggest_result_total') }}
                                         </ul>
                                     </div>
                                 {% endblock %}
@@ -88,7 +88,7 @@
                         </div>
                     </div>
                 {% else %}
-                    {{ parent() }}
+                    {{ block('layout_search_suggest_results') }}
                 {% endif %}
             {% endblock %}
         </div>
