@@ -14,6 +14,8 @@
     :active-focus-id="activeFocusId"
     :display-checkbox="displayCheckbox"
     :disable-context-menu="disableContextMenu"
+    :allow-new-categories="allowNewCategories"
+    :allow-delete-categories="allowDeleteCategories"
     :get-is-highlighted="getIsHighlighted"
     @check-item="emitCheckedItem"
 >
@@ -21,6 +23,21 @@
     {% parent() %}
     {% endblock %}
 </werkl-blog-tree-item>
+{% endblock %}
+
+{% block sw_tree_items_item_content_edit %}
+<template v-if="currentEditElement === item.data.id">
+    <sw-confirm-field
+        v-autofocus
+        class="sw-tree-detail__edit-tree-item"
+        :value="item.data.name"
+        :prevent-empty-submit="true"
+        :placeholder="getNamePlaceholder(item)"
+        @input="onFinishNameingElement"
+        @blur="onBlurTreeItemInput(item)"
+        @submit-cancel="onCancelSubmit(item)"
+    />
+</template>
 {% endblock %}
 
 {% block sw_tree_items_actions_edit %}
